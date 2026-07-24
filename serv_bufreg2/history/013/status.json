@@ -1,0 +1,5 @@
+{
+  "task": "Eliminate Multiple Assignments",
+  "fev.sh": "pass",
+  "llm": "cnt_next assigned twice but under mutually exclusive M5 conditions \u2014 permitted. No other multi-assignment found."
+}

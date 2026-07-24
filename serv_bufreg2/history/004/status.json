@@ -1,0 +1,5 @@
+{
+  "task": "Reset and Clock",
+  "fev.sh": "pass",
+  "llm": "Added wire clk = i_clk; bridge; updated always @(posedge i_clk) -> always @(posedge clk); no reset present"
+}

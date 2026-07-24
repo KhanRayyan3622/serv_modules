@@ -1,0 +1,5 @@
+{
+  "task": "Define M5 Configurations",
+  "fev.sh": "pass",
+  "llm": "Created config.json (W1/W4 configs); updated fev_full_W4.eqy to read wip_W4.sv; fev.sh compiles per M5 config"
+}

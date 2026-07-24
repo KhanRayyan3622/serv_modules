@@ -1,0 +1,5 @@
+{
+  "task": "Review and Prepare Code for Handoff",
+  "fev.sh": "pass",
+  "llm": "Added conversion note; all comments preserved; structure aligns with prepared.sv; fev_full.eqy reviewed (group* is sound, provides full equivalence coverage)"
+}

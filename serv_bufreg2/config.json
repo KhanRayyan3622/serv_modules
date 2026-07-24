@@ -1,0 +1,8 @@
+{
+  "top": "serv_bufreg2",
+  "M5_configs": {
+    "W1": "--m5def cond_w_eq_1=1",
+    "W4": "--m5def cond_w_eq_1=0"
+  },
+  "default_config": "W1"
+}

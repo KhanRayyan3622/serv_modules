@@ -1,0 +1,5 @@
+{
+  "task": "Simplify Code Generation",
+  "fev.sh": "pass",
+  "llm": "Single generate if chain (W==1/W==4 for cnt_next) cannot be eliminated: width-dependent concatenations and out-of-range bit refs. Needs M5 conditioning."
+}

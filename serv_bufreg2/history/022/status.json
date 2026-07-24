@@ -1,0 +1,5 @@
+{
+  "task": "Consolidate the SV-TLV Interface",
+  "fev.sh": "pass",
+  "llm": "Added input connection section ($en=*i_en etc.) and output section (*o_op_b=$op_b etc.); all *i_xxx/*o_xxx removed from logic; $qq for o_q, $dat_out for o_dat"
+}

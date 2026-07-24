@@ -1,0 +1,5 @@
+{
+  "task": "Signal Assignments to TLV Pipesignal Assignments",
+  "fev.sh": "pass",
+  "llm": "Converted all internal assigns to TLV pipesignals; dhi/dlo to <<1$; outputs use * prefix; $dhi escaped where needed in SV_plus context"
+}

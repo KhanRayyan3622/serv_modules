@@ -1,0 +1,5 @@
+{
+  "task": "Eliminate Always Comb",
+  "fev.sh": "pass",
+  "llm": "No always_comb or non-edge-triggered always blocks. Single always @(posedge clk) is retained."
+}

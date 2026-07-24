@@ -1,0 +1,27 @@
+[options]
+
+[gold]
+read -sv feved_W4.sv
+chparam -set W 4 -set B 3
+prep -top serv_bufreg2
+
+[gate]
+read -sv wip_W4.sv
+chparam -set W 4 -set B 3
+prep -top serv_bufreg2
+
+[match serv_bufreg2]
+gold-match DEFAULT_byte_valid_a0 DEFAULT_byte_valid_a0
+gold-match DEFAULT_shift_en_a0 DEFAULT_shift_en_a0
+gold-match DEFAULT_cnt_en_a0 DEFAULT_cnt_en_a0
+gold-match DEFAULT_cnt_next_a0 DEFAULT_cnt_next_a0
+gold-match DEFAULT_dat_shamt_a0 DEFAULT_dat_shamt_a0
+gold-match DEFAULT_dhi_a0 DEFAULT_dhi_a0
+gold-match DEFAULT_dlo_a0 DEFAULT_dlo_a0
+
+[collect *]
+group *
+
+[strategy simple]
+use sat
+depth 10

@@ -1,0 +1,5 @@
+{
+  "task": "Review Commenting and Structure",
+  "fev.sh": "pass",
+  "llm": "Reordered o_q before o_dat (matching prepared.sv); moved High-and-low comment to before o_dat; en_dat/en_dhi placed before state assignments"
+}

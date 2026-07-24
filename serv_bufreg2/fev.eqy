@@ -1,0 +1,16 @@
+[options]
+
+[gold]
+read -sv feved.tlv
+prep -top serv_bufreg2
+
+[gate]
+read -sv wip.tlv
+prep -top serv_bufreg2
+
+[collect *]
+group *
+
+[strategy simple]
+use sat
+depth 10

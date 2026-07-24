@@ -1,0 +1,5 @@
+{
+  "task": "Configure Using M5",
+  "fev.sh": "pass",
+  "llm": "Replaced generate if (W==1)/else if (W==4) with m5_if_eq_block(m5_cond_w_eq_1) \u2014 direct flattened form"
+}

@@ -1,0 +1,5 @@
+{
+  "task": "Naming Conventions",
+  "fev.sh": "pass",
+  "llm": "All internal signals already TLV-compliant. Generate block labels gone (M5). No renames needed."
+}

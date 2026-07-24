@@ -1,0 +1,5 @@
+{
+  "task": "If/Else and Case to Ternary",
+  "fev.sh": "pass",
+  "llm": "Converted two conditional always-block assignments to ternary with explicit recirculation; extracted en_dat and en_dhi as intermediate wires"
+}

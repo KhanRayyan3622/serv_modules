@@ -1,0 +1,5 @@
+{
+  "task": "Non-vector Signals",
+  "fev.sh": "pass",
+  "llm": "No signed, struct, union, or user-defined types. All signals are bit-vectors or booleans. No changes."
+}
