@@ -1,0 +1,25 @@
+serv_alu . A:dynports=1 A:top=1 A:src="feved.tlv:2.1-81.10"
+serv_alu rs1_sx w=0:0 A:src="feved.tlv:34.9-34.15"
+serv_alu result_slt w=0:0
+serv_alu result_lt w=0:0 A:src="feved.tlv:41.9-41.18"
+serv_alu result_eq w=0:0 A:src="feved.tlv:43.9-43.18"
+serv_alu result_bool w=1:0 A:src="feved.tlv:59.15-59.26"
+serv_alu result_add w=1:0 A:src="feved.tlv:25.16-25.26"
+serv_alu op_b_sx w=0:0 A:src="feved.tlv:35.9-35.16"
+serv_alu o_rd w=1:0 A:src="feved.tlv:23.22-23.26" P=O
+serv_alu o_cmp w=0:0 A:src="feved.tlv:12.21-12.26" P=O
+serv_alu i_sub w=0:0 A:src="feved.tlv:14.20-14.25" P=I
+serv_alu i_rs1 w=1:0 A:src="feved.tlv:20.22-20.27" P=I
+serv_alu i_rd_sel w=2:0 A:src="feved.tlv:18.21-18.29" P=I
+serv_alu i_op_b w=1:0 A:src="feved.tlv:21.22-21.28" P=I
+serv_alu i_en w=0:0 A:src="feved.tlv:10.20-10.24" P=I
+serv_alu i_cnt0 w=0:0 A:src="feved.tlv:11.20-11.26" P=I
+serv_alu i_cmp_sig w=0:0 A:src="feved.tlv:17.20-17.29" P=I
+serv_alu i_cmp_eq w=0:0 A:src="feved.tlv:16.20-16.28" P=I
+serv_alu i_buf w=1:0 A:src="feved.tlv:22.22-22.27" P=I
+serv_alu i_bool_op w=1:0 A:src="feved.tlv:15.21-15.30" P=I
+serv_alu cmp_r w=0:0 A:src="feved.tlv:28.16-28.21"
+serv_alu clk w=0:0 A:src="feved.tlv:8.20-8.23" P=I
+serv_alu add_cy_r w=1:0 A:src="feved.tlv:31.16-31.24"
+serv_alu add_cy w=0:0 A:src="feved.tlv:30.16-30.22"
+serv_alu add_b w=1:0 A:src="feved.tlv:37.15-37.20"

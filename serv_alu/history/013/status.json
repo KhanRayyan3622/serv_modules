@@ -1,0 +1,1 @@
+{"task": "Configure Using M5", "fev.sh": "pass", "llm": "generate if (W>1) replaced by m5_if_eq_block(m5_cond_w_gt_1,1,...); both configs pass FEV"}

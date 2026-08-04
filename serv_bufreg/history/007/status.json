@@ -1,0 +1,1 @@
+{"task": "Eliminate Split Assignments", "fev.sh": "PASS", "llm": "Unified c_r split NBA to c_r <= {{B{1'b0}}, c & i_en}. Unified data[31:2]/data[1:0] in gen_w_eq_1 into single 32-bit NBA with recirculation via data_hi_w1/data_lo_w1 intermediates."}

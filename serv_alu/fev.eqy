@@ -1,0 +1,15 @@
+[options]
+
+[gold]
+read_verilog -sv feved.tlv
+#chparam -set W 1
+prep -top serv_alu
+
+[gate]
+read_verilog -sv wip.sv
+#chparam -set W 1
+prep -top serv_alu
+
+[strategy sat]
+use sat
+depth 10

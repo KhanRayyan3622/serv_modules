@@ -1,0 +1,49 @@
+{
+  "partition": {
+    "index": 7,
+    "name": "serv_alu.add_cy",
+    "inbits": {
+      "add_b": [
+        0,
+        1
+      ],
+      "add_cy_r": [
+        0,
+        1
+      ],
+      "i_rs1": [
+        0,
+        1
+      ]
+    },
+    "outbits": {
+      "add_cy": [
+        0
+      ],
+      "result_add": [
+        0,
+        1
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu.add_cy",
+    "internal": {},
+    "unused": {},
+    "cellcount": 2,
+    "bitcount": 12
+  },
+  "gate_module": {
+    "name": "gold.serv_alu.add_cy",
+    "internal": {
+      "DEFAULT_rs1_a0": [
+        0,
+        1
+      ]
+    },
+    "unused": {},
+    "cellcount": 4,
+    "bitcount": 14
+  }
+}

@@ -1,0 +1,1 @@
+{"task": "Parameters", "fev.sh": "PASS", "llm": "Created fev_full_W4.eqy for W=4 config. Two key param sets: W=1 (default, gen_w_eq_1) and W=4 (gen_lsb_w_4). MDU only affects combinational o_lsb output, covered implicitly."}

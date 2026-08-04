@@ -1,0 +1,36 @@
+# [serv_alu] gold-match add_b DEFAULT_add_b_a0
+serv_alu add_b DEFAULT_add_b_a0
+# [serv_alu] gold-match add_cy DEFAULT_add_cy_a0
+serv_alu add_cy DEFAULT_add_cy_a0
+# [serv_alu] gold-match add_cy_r DEFAULT_add_cy_r_a0
+serv_alu add_cy_r DEFAULT_add_cy_r_a0
+# [serv_alu] gold-match cmp_r DEFAULT_cmp_r_a0
+serv_alu cmp_r DEFAULT_cmp_r_a0
+# [serv_alu] gold-match op_b_sx DEFAULT_op_b_sx_a0
+serv_alu op_b_sx DEFAULT_op_b_sx_a0
+# [serv_alu] gold-match result_add DEFAULT_result_add_a0
+serv_alu result_add DEFAULT_result_add_a0
+# [serv_alu] gold-match result_bool DEFAULT_result_bool_a0
+serv_alu result_bool DEFAULT_result_bool_a0
+# [serv_alu] gold-match result_eq DEFAULT_result_eq_a0
+serv_alu result_eq DEFAULT_result_eq_a0
+# [serv_alu] gold-match result_lt DEFAULT_result_lt_a0
+serv_alu result_lt DEFAULT_result_lt_a0
+# [serv_alu] gold-match result_slt DEFAULT_result_slt_a0
+serv_alu result_slt DEFAULT_result_slt_a0
+# [serv_alu] gold-match rs1_sx DEFAULT_rs1_sx_a0
+serv_alu rs1_sx DEFAULT_rs1_sx_a0
+# [*] gold-match *
+serv_alu clk clk
+serv_alu i_bool_op i_bool_op
+serv_alu i_buf i_buf
+serv_alu i_cmp_eq i_cmp_eq
+serv_alu i_cmp_sig i_cmp_sig
+serv_alu i_cnt0 i_cnt0
+serv_alu i_en i_en
+serv_alu i_op_b i_op_b
+serv_alu i_rd_sel i_rd_sel
+serv_alu i_rs1 i_rs1
+serv_alu i_sub i_sub
+serv_alu o_cmp o_cmp
+serv_alu o_rd o_rd

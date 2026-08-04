@@ -1,0 +1,1 @@
+{"task": "Consolidate the SV-TLV Interface", "fev.sh": "pass", "llm": "All 10 inputs bridged to pipesignals; 2 outputs bridged; no Verilog signals in logic; FEV PASS"}

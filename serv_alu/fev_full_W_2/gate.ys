@@ -1,0 +1,7 @@
+read_verilog -sv wip_W_GT_1.sv
+chparam -set W 2
+prep -top serv_alu
+opt_clean
+check -initdrv
+setundef -undriven -undef
+write_rtlil fev_full_W_2/gate.il

@@ -1,0 +1,1 @@
+{"task": "Naming Conventions", "fev.sh": "PASS", "llm": "Renamed: c->cy, q->qq, c_r->cc_r. Updated fev_full.eqy and fev_full_W4.eqy match sections (gold=old, gate=new names). Fixed fev_full_W4.eqy: M5 flattened genblk2.gen_lsb_w_4 hierarchy so gate signals now at module level. Added state matches to fev.eqy (needed since cc_r rename breaks auto-matching)."}

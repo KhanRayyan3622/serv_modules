@@ -1,0 +1,117 @@
+{
+  "partition": {
+    "index": 12,
+    "name": "serv_alu",
+    "inbits": {
+      "clk": [
+        0
+      ],
+      "i_bool_op": [
+        0,
+        1
+      ],
+      "i_buf": [
+        0,
+        1
+      ],
+      "i_cmp_eq": [
+        0
+      ],
+      "i_cmp_sig": [
+        0
+      ],
+      "i_cnt0": [
+        0
+      ],
+      "i_en": [
+        0
+      ],
+      "i_op_b": [
+        0,
+        1
+      ],
+      "i_rd_sel": [
+        0,
+        1,
+        2
+      ],
+      "i_rs1": [
+        0,
+        1
+      ],
+      "i_sub": [
+        0
+      ]
+    },
+    "outbits": {
+      "o_cmp": [
+        0
+      ],
+      "o_rd": [
+        0,
+        1
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu",
+    "internal": {},
+    "unused": {},
+    "cellcount": 30,
+    "bitcount": 65
+  },
+  "gate_module": {
+    "name": "gold.serv_alu",
+    "internal": {
+      "DEFAULT_add_cy_r_n1": [
+        0
+      ],
+      "DEFAULT_bool_op_a0": [
+        0,
+        1
+      ],
+      "DEFAULT_buf_a0": [
+        0,
+        1
+      ],
+      "DEFAULT_cmp_a0": [
+        0
+      ],
+      "DEFAULT_cmp_eq_a0": [
+        0
+      ],
+      "DEFAULT_cmp_r_n1": [
+        0
+      ],
+      "DEFAULT_cmp_sig_a0": [
+        0
+      ],
+      "DEFAULT_cnt0_a0": [
+        0
+      ],
+      "DEFAULT_en_a0": [
+        0
+      ],
+      "DEFAULT_op_b_a0": [
+        0,
+        1
+      ],
+      "DEFAULT_rd_sel_a0": [
+        0,
+        1,
+        2
+      ],
+      "DEFAULT_rs1_a0": [
+        0,
+        1
+      ],
+      "DEFAULT_sub_a0": [
+        0
+      ]
+    },
+    "unused": {},
+    "cellcount": 47,
+    "bitcount": 82
+  }
+}

@@ -1,0 +1,55 @@
+EQY  0:06:22 [fev_full] read_gold: starting process "yosys -ql fev_full/gold.log fev_full/gold.ys"
+EQY  0:06:22 [fev_full] read_gold: finished (returncode=0)
+EQY  0:06:22 [fev_full] read_gate: starting process "yosys -ql fev_full/gate.log fev_full/gate.ys"
+EQY  0:06:22 [fev_full] read_gate: finished (returncode=0)
+EQY  0:06:22 [fev_full] combine: starting process "yosys -ql fev_full/combine.log fev_full/combine.ys"
+EQY  0:06:22 [fev_full] combine: finished (returncode=0)
+EQY  0:06:22 [fev_full] partition: starting process "cd fev_full; yosys -ql partition.log partition.ys"
+EQY  0:06:22 [fev_full] partition: finished (returncode=0)
+EQY  0:06:22 [fev_full] run: starting process "make -C fev_full -f strategies.mk"
+EQY  0:06:22 [fev_full] run: make: Entering directory '/home/rio/gsoc/serv_modules/serv_alu/fev_full'
+EQY  0:06:22 [fev_full] run: Running strategy 'sat' on 'serv_alu.add_b'..
+EQY  0:06:22 [fev_full] run: Proved equivalence of partition 'serv_alu.add_b' using strategy 'sat'
+EQY  0:06:22 [fev_full] run: Running strategy 'sat' on 'serv_alu.add_cy'..
+EQY  0:06:22 [fev_full] run: Proved equivalence of partition 'serv_alu.add_cy' using strategy 'sat'
+EQY  0:06:22 [fev_full] run: Running strategy 'sat' on 'serv_alu.add_cy_r'..
+EQY  0:06:22 [fev_full] run: Proved equivalence of partition 'serv_alu.add_cy_r' using strategy 'sat'
+EQY  0:06:22 [fev_full] run: Running strategy 'sat' on 'serv_alu.cmp_r'..
+EQY  0:06:22 [fev_full] run: Proved equivalence of partition 'serv_alu.cmp_r' using strategy 'sat'
+EQY  0:06:22 [fev_full] run: Running strategy 'sat' on 'serv_alu.o_cmp'..
+EQY  0:06:23 [fev_full] run: Proved equivalence of partition 'serv_alu.o_cmp' using strategy 'sat'
+EQY  0:06:23 [fev_full] run: Running strategy 'sat' on 'serv_alu.o_rd'..
+EQY  0:06:23 [fev_full] run: Proved equivalence of partition 'serv_alu.o_rd' using strategy 'sat'
+EQY  0:06:23 [fev_full] run: Running strategy 'sat' on 'serv_alu.op_b_sx'..
+EQY  0:06:23 [fev_full] run: Proved equivalence of partition 'serv_alu.op_b_sx' using strategy 'sat'
+EQY  0:06:23 [fev_full] run: Running strategy 'sat' on 'serv_alu.result_bool'..
+EQY  0:06:23 [fev_full] run: Proved equivalence of partition 'serv_alu.result_bool' using strategy 'sat'
+EQY  0:06:23 [fev_full] run: Running strategy 'sat' on 'serv_alu.result_eq'..
+EQY  0:06:23 [fev_full] run: Proved equivalence of partition 'serv_alu.result_eq' using strategy 'sat'
+EQY  0:06:23 [fev_full] run: Running strategy 'sat' on 'serv_alu.result_lt'..
+EQY  0:06:23 [fev_full] run: Proved equivalence of partition 'serv_alu.result_lt' using strategy 'sat'
+EQY  0:06:23 [fev_full] run: Running strategy 'sat' on 'serv_alu.result_slt'..
+EQY  0:06:23 [fev_full] run: Proved equivalence of partition 'serv_alu.result_slt' using strategy 'sat'
+EQY  0:06:23 [fev_full] run: Running strategy 'sat' on 'serv_alu.rs1_sx'..
+EQY  0:06:23 [fev_full] run: Proved equivalence of partition 'serv_alu.rs1_sx' using strategy 'sat'
+EQY  0:06:23 [fev_full] run: make -f strategies.mk summary
+EQY  0:06:23 [fev_full] run: make[1]: Entering directory '/home/rio/gsoc/serv_modules/serv_alu/fev_full'
+EQY  0:06:23 [fev_full] run: make[1]: Leaving directory '/home/rio/gsoc/serv_modules/serv_alu/fev_full'
+EQY  0:06:23 [fev_full] run: make: Leaving directory '/home/rio/gsoc/serv_modules/serv_alu/fev_full'
+EQY  0:06:23 [fev_full] run: finished (returncode=0)
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.o_rd
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.o_cmp
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.rs1_sx
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.result_slt
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.result_lt
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.result_eq
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.result_bool
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.add_cy
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.cmp_r
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.add_cy_r
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.op_b_sx
+EQY  0:06:23 [fev_full] Successfully proved equivalence of partition serv_alu.add_b
+EQY  0:06:23 [fev_full] Successfully proved designs equivalent
+EQY  0:06:23 [fev_full] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+EQY  0:06:23 [fev_full] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+EQY  0:06:23 [fev_full] DONE (PASS, rc=0)

@@ -1,0 +1,1 @@
+{"task": "Eliminate Always Comb", "fev.sh": "pass", "llm": "No always_comb blocks; all combinational logic already in assign statements"}

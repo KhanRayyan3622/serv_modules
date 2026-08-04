@@ -1,0 +1,1 @@
+{"task": "Signal Assignments to TLV Pipesignal Assignments", "fev.sh": "pass", "llm": "All 11 internal signals converted to TLV pipesignals; match lists updated to DEFAULT_*_a0 names; FEV PASS both configs"}

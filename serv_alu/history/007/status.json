@@ -1,0 +1,1 @@
+{"task": "Eliminate Split Assignments", "fev.sh": "pass", "llm": "add_cy_r: single 1-bit assign (zero-extends); result_slt: generate if/else with full-width assign each branch"}

@@ -1,0 +1,54 @@
+{
+  "partition": {
+    "index": 0,
+    "name": "serv_alu.o_rd",
+    "inbits": {
+      "i_buf": [
+        0
+      ],
+      "i_rd_sel": [
+        0,
+        1,
+        2
+      ],
+      "result_add": [
+        0
+      ],
+      "result_bool": [
+        0
+      ],
+      "result_slt": [
+        0
+      ]
+    },
+    "outbits": {
+      "o_rd": [
+        0
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu.o_rd",
+    "internal": {},
+    "unused": {},
+    "cellcount": 6,
+    "bitcount": 13
+  },
+  "gate_module": {
+    "name": "gold.serv_alu.o_rd",
+    "internal": {
+      "DEFAULT_buf_a0": [
+        0
+      ],
+      "DEFAULT_rd_sel_a0": [
+        0,
+        1,
+        2
+      ]
+    },
+    "unused": {},
+    "cellcount": 10,
+    "bitcount": 17
+  }
+}

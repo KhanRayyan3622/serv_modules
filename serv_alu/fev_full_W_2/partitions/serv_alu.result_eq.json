@@ -1,0 +1,42 @@
+{
+  "partition": {
+    "index": 5,
+    "name": "serv_alu.result_eq",
+    "inbits": {
+      "cmp_r": [
+        0
+      ],
+      "i_cnt0": [
+        0
+      ],
+      "result_add": [
+        0,
+        1
+      ]
+    },
+    "outbits": {
+      "result_eq": [
+        0
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu.result_eq",
+    "internal": {},
+    "unused": {},
+    "cellcount": 4,
+    "bitcount": 8
+  },
+  "gate_module": {
+    "name": "gold.serv_alu.result_eq",
+    "internal": {
+      "DEFAULT_cnt0_a0": [
+        0
+      ]
+    },
+    "unused": {},
+    "cellcount": 5,
+    "bitcount": 9
+  }
+}

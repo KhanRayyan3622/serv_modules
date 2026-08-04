@@ -1,0 +1,15 @@
+INFORM(0) (PROD_INFO):
+	SandPiper(TM) 1.14-2022/10/10-beta-Pro from Redwood EDA, LLC
+	(DEV) Run as: "java -jar sandpiper.jar --outdir=out --nopath -i ./wip.m5out.tlv -o wip.sv
+	For help, including product info, run with -h.
+
+INFORM(0) (LICENSE):
+	Licensed to "Redwood EDA, LLC" as: Full Edition.
+
+INFORM(0) (FILES):
+	Reading "./wip.m5out.tlv"
+	to produce:
+		Translated HDL File: "out/wip.sv"
+		Generated HDL File: "out/wip_gen.sv"
+
+You have agreed to our Terms of Service here: https://makerchip.com/terms.

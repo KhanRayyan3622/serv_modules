@@ -1,0 +1,1 @@
+{"task": "Define M5 Configurations", "fev.sh": "pass", "llm": "cond_w_gt_1 in config.json; fev_full_W_2.eqy reads wip_W_GT_1.sv; fev.sh updated for per-config SandPiper runs"}

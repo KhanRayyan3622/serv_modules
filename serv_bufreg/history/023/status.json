@@ -1,0 +1,1 @@
+{"task": "TLV Macro", "fev.sh": "PASS", "llm": "Extracted core logic into \\TLV serv_bufreg(/_top) macro. Module \\TLV region: input connections -> m5+serv_bufreg(/top) -> output connections. W=4 \\SV_plus outputs stay in macro (documented deviation)."}

@@ -1,0 +1,27 @@
+[options]
+
+[gold]
+read -sv prepared.sv
+chparam -set W 4
+prep -top serv_bufreg
+
+[gate]
+read -sv wip_W_4.sv
+chparam -set W 4
+prep -top serv_bufreg
+
+[match serv_bufreg]
+gold-match c DEFAULT_cy_a0
+gold-match q DEFAULT_qq_a0
+gold-match c_r DEFAULT_cc_r_a0
+gold-match data DEFAULT_data_a0
+gold-match clr_lsb DEFAULT_clr_lsb_a0
+gold-match genblk2.gen_lsb_w_4.lsb DEFAULT_lsb_a0
+gold-match genblk2.gen_lsb_w_4.data_tail DEFAULT_data_tail_a0
+gold-match genblk2.gen_lsb_w_4.shift_amount DEFAULT_shift_amount_a0
+gold-match genblk2.gen_lsb_w_4.muxdata muxdata
+gold-nomatch genblk2.gen_lsb_w_4.muxout
+
+[strategy simple]
+use sat
+depth 10

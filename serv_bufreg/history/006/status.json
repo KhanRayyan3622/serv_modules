@@ -1,0 +1,1 @@
+{"task": "Simplify Code Generation", "fev.sh": "PASS (no changes)", "llm": "All generate if blocks are poor candidates. gen_clr_lsb_w_gt_1: reversed range [0:1] when W=1. gen_w_eq_1/gen_lsb_w_4: data_tail[W-2:0] illegal at W=1, locals lsb/muxout/muxdata can't be referenced outside. All remaining for M5."}

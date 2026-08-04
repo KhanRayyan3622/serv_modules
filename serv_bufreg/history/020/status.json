@@ -1,0 +1,1 @@
+{"task": "Convert Remaining Signals to Pipesignals", "fev.sh": "PASS", "llm": "Converted shift_amount to pure TLV pipesignal ($shift_amount[2:0]). Inlined muxout into o_q assignment in \\SV_plus (no separate muxout pipesignal - SandPiper array issue with $$name[range]). muxdata remains Verilog (dynamic +: part-select). Updated fev_full_W4.eqy: gold-nomatch for muxout."}

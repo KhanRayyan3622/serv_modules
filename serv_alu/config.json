@@ -1,0 +1,8 @@
+{
+  "top": "serv_alu",
+  "M5_configs": {
+    "W_EQ_1": "--m5def cond_w_gt_1=0",
+    "W_GT_1": "--m5def cond_w_gt_1=1"
+  },
+  "default_config": "W_EQ_1"
+}

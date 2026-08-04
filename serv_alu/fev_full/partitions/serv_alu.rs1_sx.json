@@ -1,0 +1,41 @@
+{
+  "partition": {
+    "index": 2,
+    "name": "serv_alu.rs1_sx",
+    "inbits": {
+      "i_cmp_sig": [
+        0
+      ],
+      "i_rs1": [
+        0
+      ]
+    },
+    "outbits": {
+      "rs1_sx": [
+        0
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu.rs1_sx",
+    "internal": {},
+    "unused": {},
+    "cellcount": 1,
+    "bitcount": 3
+  },
+  "gate_module": {
+    "name": "gold.serv_alu.rs1_sx",
+    "internal": {
+      "DEFAULT_cmp_sig_a0": [
+        0
+      ],
+      "DEFAULT_rs1_a0": [
+        0
+      ]
+    },
+    "unused": {},
+    "cellcount": 3,
+    "bitcount": 5
+  }
+}

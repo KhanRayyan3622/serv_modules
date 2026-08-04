@@ -1,0 +1,1 @@
+{"task": "Simplify Code Generation", "fev.sh": "pass", "llm": "No changes: generate if (W>1) is a poor candidate; zero-width issues prevent extraction"}

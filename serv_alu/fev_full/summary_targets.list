@@ -1,0 +1,12 @@
+strategies/serv_alu.o_rd/sat/status
+strategies/serv_alu.o_cmp/sat/status
+strategies/serv_alu.rs1_sx/sat/status
+strategies/serv_alu.result_slt/sat/status
+strategies/serv_alu.result_lt/sat/status
+strategies/serv_alu.result_eq/sat/status
+strategies/serv_alu.result_bool/sat/status
+strategies/serv_alu.add_cy/sat/status
+strategies/serv_alu.cmp_r/sat/status
+strategies/serv_alu.add_cy_r/sat/status
+strategies/serv_alu.op_b_sx/sat/status
+strategies/serv_alu.add_b/sat/status

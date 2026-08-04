@@ -1,0 +1,51 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.65+59 (git sha1 94ec78b6e, g++-11 11.5.0-10ubuntu1~20~ppa3 -fPIC -O3)
+
+-- Executing script file `fev_full_W_2/combine.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: fev_full_W_2/gold.il
+
+2. Executing UNIQUIFY pass (creating unique copies of modules).
+Created 0 unique modules.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `serv_alu'. Setting top module to serv_alu.
+
+3.1. Analyzing design hierarchy..
+Top module:  \serv_alu
+
+3.2. Analyzing design hierarchy..
+Top module:  \serv_alu
+Removed 0 unused modules.
+
+4. Executing RTLIL frontend.
+Input filename: fev_full_W_2/gate_recoded.il
+
+5. Executing UNIQUIFY pass (creating unique copies of modules).
+Created 0 unique modules.
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `serv_alu'. Setting top module to serv_alu.
+
+6.1. Analyzing design hierarchy..
+Top module:  \serv_alu
+
+6.2. Analyzing design hierarchy..
+Top module:  \serv_alu
+Removed 0 unused modules.
+
+7. Executing MITER pass (creating miter circuit).
+Creating miter cell "miter" with gold cell "gold.serv_alu" and gate cell "gate.serv_alu".
+
+8. Executing RTLIL backend.
+Output filename: fev_full_W_2/combined.il
+
+End of script. Logfile hash: 054d41ce1d, time: 0.01s, user: 0.01s, system: 0.01s, MEM: 18.09 MB peak
+Yosys 0.65+59 (git sha1 94ec78b6e, g++-11 11.5.0-10ubuntu1~20~ppa3 -fPIC -O3)
+Time spent: 27% 4x read_rtlil (0 sec), 20% 2x write_rtlil (0 sec), ...

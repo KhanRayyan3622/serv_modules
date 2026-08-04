@@ -1,0 +1,1 @@
+{"task": "If/Else and Case to Ternary", "fev.sh": "PASS", "llm": "Converted gen_lsb_w_4 always block: if(i_en)if(i_cnt0)lsb->ternary with recirculation; if(i_en)data->ternary; if(i_en)data_tail->ternary. gen_w_eq_1 already ternary. No case statements."}

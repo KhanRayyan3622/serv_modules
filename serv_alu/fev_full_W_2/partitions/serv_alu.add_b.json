@@ -1,0 +1,44 @@
+{
+  "partition": {
+    "index": 11,
+    "name": "serv_alu.add_b",
+    "inbits": {
+      "i_op_b": [
+        0,
+        1
+      ],
+      "i_sub": [
+        0
+      ]
+    },
+    "outbits": {
+      "add_b": [
+        0,
+        1
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu.add_b",
+    "internal": {},
+    "unused": {},
+    "cellcount": 1,
+    "bitcount": 5
+  },
+  "gate_module": {
+    "name": "gold.serv_alu.add_b",
+    "internal": {
+      "DEFAULT_op_b_a0": [
+        0,
+        1
+      ],
+      "DEFAULT_sub_a0": [
+        0
+      ]
+    },
+    "unused": {},
+    "cellcount": 4,
+    "bitcount": 8
+  }
+}

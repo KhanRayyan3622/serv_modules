@@ -1,0 +1,41 @@
+{
+  "partition": {
+    "index": 10,
+    "name": "serv_alu.op_b_sx",
+    "inbits": {
+      "i_cmp_sig": [
+        0
+      ],
+      "i_op_b": [
+        1
+      ]
+    },
+    "outbits": {
+      "op_b_sx": [
+        0
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu.op_b_sx",
+    "internal": {},
+    "unused": {},
+    "cellcount": 1,
+    "bitcount": 3
+  },
+  "gate_module": {
+    "name": "gold.serv_alu.op_b_sx",
+    "internal": {
+      "DEFAULT_cmp_sig_a0": [
+        0
+      ],
+      "DEFAULT_op_b_a0": [
+        1
+      ]
+    },
+    "unused": {},
+    "cellcount": 3,
+    "bitcount": 5
+  }
+}

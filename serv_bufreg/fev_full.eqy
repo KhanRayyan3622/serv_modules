@@ -1,0 +1,22 @@
+[options]
+
+[gold]
+read -sv prepared.sv
+#chparam -set W 1
+prep -top serv_bufreg
+
+[gate]
+read -sv wip.sv
+#chparam -set W 1
+prep -top serv_bufreg
+
+[match serv_bufreg]
+gold-match c DEFAULT_cy_a0
+gold-match q DEFAULT_qq_a0
+gold-match c_r DEFAULT_cc_r_a0
+gold-match data DEFAULT_data_a0
+gold-match clr_lsb DEFAULT_clr_lsb_a0
+
+[strategy simple]
+use sat
+depth 10

@@ -1,0 +1,186 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.65+59 (git sha1 94ec78b6e, g++-11 11.5.0-10ubuntu1~20~ppa3 -fPIC -O3)
+
+-- Executing script file `fev_full/gold.ys' --
+
+1. Executing Verilog-2005 frontend: feved.tlv
+Parsing SystemVerilog input from `feved.tlv' to AST representation.
+Generating RTLIL representation for module `\serv_alu'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \serv_alu
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \serv_alu
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 1 assignment to connection.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~1 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\serv_alu.$proc$feved.tlv:73$27'.
+     1/1: $0\cmp_r[0:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\serv_alu.\cmp_r' using process `\serv_alu.$proc$feved.tlv:73$27'.
+  created $dff cell `$procdff$31' with positive edge clock.
+Creating register for signal `\serv_alu.\add_cy_r' using process `\serv_alu.$proc$feved.tlv:73$27'.
+  created $dff cell `$procdff$32' with positive edge clock.
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\serv_alu.$proc$feved.tlv:73$27'.
+Removing empty process `serv_alu.$proc$feved.tlv:73$27'.
+Cleaned up 1 empty switch.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_alu.
+<suppressed ~1 debug messages>
+
+2.3. Executing FUTURE pass.
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_alu.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_alu..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module serv_alu...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_alu.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\serv_alu'.
+Computing hashes of 29 cells of `\serv_alu'.
+Finding duplicate cells in `\serv_alu'.
+Removed a total of 0 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \serv_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \serv_alu.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\serv_alu'.
+Computing hashes of 29 cells of `\serv_alu'.
+Finding duplicate cells in `\serv_alu'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_alu..
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_alu.
+
+2.7.8. Finished fast OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_alu..
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_alu.
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\serv_alu'.
+Computing hashes of 29 cells of `\serv_alu'.
+Finding duplicate cells in `\serv_alu'.
+Removed a total of 0 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_alu..
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Executing SORT pass.
+
+2.13. Printing statistics.
+
+=== serv_alu ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       41 wires
+       45 wire bits
+       24 public wires
+       27 public wire bits
+       13 ports
+       16 port bits
+       29 cells
+        4   $add
+       10   $and
+        2   $dff
+        1   $logic_not
+        3   $mux
+        2   $not
+        5   $or
+        2   $xor
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module serv_alu...
+Found and reported 0 problems.
+
+3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_alu..
+
+4. Executing CHECK pass (checking for obvious problems).
+Checking module serv_alu...
+Found and reported 0 problems.
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing RTLIL backend.
+Output filename: fev_full/gold.il
+
+End of script. Logfile hash: 8585e532e9, time: 0.02s, user: 0.03s, system: 0.00s, MEM: 18.43 MB peak
+Yosys 0.65+59 (git sha1 94ec78b6e, g++-11 11.5.0-10ubuntu1~20~ppa3 -fPIC -O3)
+Time spent: 34% 2x read_verilog (0 sec), 12% 3x opt_merge (0 sec), ...

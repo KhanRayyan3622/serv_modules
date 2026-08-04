@@ -1,0 +1,1 @@
+{"task": "Preparation", "fev.sh": "PASS", "llm": "Infrastructure built manually (prep.sh not present). No changes to prepared.sv. Noted: i_clk (not clk), no reset, split assignment c_r, split assignment data in gen_w_eq_1."}

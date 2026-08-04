@@ -1,0 +1,1 @@
+{"task": "Signal Matching", "fev.sh": "PASS", "llm": "Added gold-match for c, q, c_r, data, clr_lsb to fev_full.eqy. No wip.tlv changes."}

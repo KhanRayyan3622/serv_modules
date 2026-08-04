@@ -1,0 +1,44 @@
+{
+  "partition": {
+    "index": 1,
+    "name": "serv_alu.o_cmp",
+    "inbits": {
+      "i_cmp_eq": [
+        0
+      ],
+      "result_eq": [
+        0
+      ],
+      "result_lt": [
+        0
+      ]
+    },
+    "outbits": {
+      "o_cmp": [
+        0
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu.o_cmp",
+    "internal": {},
+    "unused": {},
+    "cellcount": 1,
+    "bitcount": 4
+  },
+  "gate_module": {
+    "name": "gold.serv_alu.o_cmp",
+    "internal": {
+      "DEFAULT_cmp_a0": [
+        0
+      ],
+      "DEFAULT_cmp_eq_a0": [
+        0
+      ]
+    },
+    "unused": {},
+    "cellcount": 3,
+    "bitcount": 6
+  }
+}

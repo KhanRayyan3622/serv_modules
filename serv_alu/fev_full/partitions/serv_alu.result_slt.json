@@ -1,0 +1,38 @@
+{
+  "partition": {
+    "index": 3,
+    "name": "serv_alu.result_slt",
+    "inbits": {
+      "cmp_r": [
+        0
+      ],
+      "i_cnt0": [
+        0
+      ]
+    },
+    "outbits": {
+      "result_slt": [
+        0
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu.result_slt",
+    "internal": {},
+    "unused": {},
+    "cellcount": 1,
+    "bitcount": 3
+  },
+  "gate_module": {
+    "name": "gold.serv_alu.result_slt",
+    "internal": {
+      "DEFAULT_cnt0_a0": [
+        0
+      ]
+    },
+    "unused": {},
+    "cellcount": 2,
+    "bitcount": 4
+  }
+}

@@ -1,0 +1,1 @@
+{"task": "If/Else and Case to Ternary", "fev.sh": "pass", "llm": "cmp_r: if(i_en) -> ternary with explicit recirculation; add_cy_r already ternary"}

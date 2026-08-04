@@ -1,0 +1,49 @@
+{
+  "partition": {
+    "index": 6,
+    "name": "serv_alu.result_bool",
+    "inbits": {
+      "i_bool_op": [
+        0,
+        1
+      ],
+      "i_op_b": [
+        0
+      ],
+      "i_rs1": [
+        0
+      ]
+    },
+    "outbits": {
+      "result_bool": [
+        0
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_alu.result_bool",
+    "internal": {},
+    "unused": {},
+    "cellcount": 6,
+    "bitcount": 10
+  },
+  "gate_module": {
+    "name": "gold.serv_alu.result_bool",
+    "internal": {
+      "DEFAULT_bool_op_a0": [
+        0,
+        1
+      ],
+      "DEFAULT_op_b_a0": [
+        0
+      ],
+      "DEFAULT_rs1_a0": [
+        0
+      ]
+    },
+    "unused": {},
+    "cellcount": 10,
+    "bitcount": 14
+  }
+}

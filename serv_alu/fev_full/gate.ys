@@ -1,0 +1,6 @@
+read_verilog -sv wip.sv
+prep -top serv_alu
+opt_clean
+check -initdrv
+setundef -undriven -undef
+write_rtlil fev_full/gate.il

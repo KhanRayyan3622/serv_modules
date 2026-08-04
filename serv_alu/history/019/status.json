@@ -1,0 +1,1 @@
+{"task": "Non-vector Signals", "fev.sh": "none", "llm": "All signals are boolean/bit-vector; no SV_plus remains; task is a no-op"}

@@ -1,0 +1,11 @@
+plugin -i /usr/local/bin/../share/yosys/plugins/eqy_combine.so
+read_rtlil fev_full_W_2/gold.il
+uniquify
+hierarchy
+design -stash gold
+read_rtlil fev_full_W_2/gate_recoded.il
+uniquify
+hierarchy
+design -stash gate
+eqy_combine -gold_ids fev_full_W_2/gold.ids -gate_ids fev_full_W_2/gate_recoded.ids
+write_rtlil fev_full_W_2/combined.il

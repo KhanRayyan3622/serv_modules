@@ -1,0 +1,1 @@
+{"task": "Define M5 Configurations", "fev.sh": "PASS", "llm": "Created config.json with W_1 (cond_w_eq_1=1, default) and W_4 (cond_w_eq_1=0). Updated fev_full_W4.eqy to use wip_W_4.sv. Updated fev.sh to produce wip_W_1.sv and wip_W_4.sv via sandpiper and symlink wip.sv->wip_W_1.sv."}
