@@ -1,0 +1,31 @@
+{
+  "partition": {
+    "index": 0,
+    "name": "serv_immdec.o_rs2_addr.4",
+    "inbits": {
+      "gen_immdec_w_eq_1.imm24_20": [
+        4
+      ]
+    },
+    "outbits": {
+      "o_rs2_addr": [
+        4
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_immdec.o_rs2_addr.4",
+    "internal": {},
+    "unused": {},
+    "cellcount": 1,
+    "bitcount": 2
+  },
+  "gate_module": {
+    "name": "gold.serv_immdec.o_rs2_addr.4",
+    "internal": {},
+    "unused": {},
+    "cellcount": 1,
+    "bitcount": 2
+  }
+}

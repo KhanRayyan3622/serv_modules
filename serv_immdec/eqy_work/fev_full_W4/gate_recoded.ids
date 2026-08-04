@@ -1,0 +1,46 @@
+serv_immdec . A:src="wip.sv:3.1-188.10" A:top=1 A:dynports=1
+serv_immdec o_rs2_addr w=4:0 A:src="wip.sv:17.22-17.32" P=O
+serv_immdec o_rs1_addr w=4:0 A:src="wip.sv:16.22-16.32" P=O
+serv_immdec o_rd_addr w=4:0 A:src="wip.sv:15.22-15.31" P=O
+serv_immdec o_imm w=3:0 A:src="wip.sv:20.24-20.29" P=O
+serv_immdec o_csr_imm w=3:0 A:src="wip.sv:19.24-19.33" P=O
+serv_immdec i_wb_rdt w=31:7 A:src="wip.sv:23.22-23.30" P=I
+serv_immdec i_wb_en w=0:0 A:src="wip.sv:22.21-22.28" P=I
+serv_immdec i_immdec_en w=3:0 A:src="wip.sv:12.22-12.33" P=I
+serv_immdec i_ctrl w=3:0 A:src="wip.sv:14.22-14.28" P=I
+serv_immdec i_csr_imm_en w=0:0 A:src="wip.sv:13.21-13.33" P=I
+serv_immdec i_cnt_en w=0:0 A:src="wip.sv:9.21-9.29" P=I
+serv_immdec i_cnt_done w=0:0 A:src="wip.sv:10.21-10.31" P=I
+serv_immdec i_clk w=0:0 A:src="wip.sv:7.21-7.26" P=I
+serv_immdec gen_immdec_w_eq_4.signbit w=0:0 A:src="wip.sv:130.18-130.25"
+serv_immdec gen_immdec_w_eq_4.rs2_addr w=4:0 A:src="wip.sv:99.21-99.29"
+serv_immdec gen_immdec_w_eq_4.rs1_addr w=4:0 A:src="wip.sv:98.21-98.29"
+serv_immdec gen_immdec_w_eq_4.rd_addr w=4:0 A:src="wip.sv:97.21-97.28"
+serv_immdec gen_immdec_w_eq_4.i9 w=0:0 A:src="wip.sv:123.18-123.20"
+serv_immdec gen_immdec_w_eq_4.i8 w=0:0 A:src="wip.sv:124.18-124.20"
+serv_immdec gen_immdec_w_eq_4.i7_2 w=0:0 A:src="wip.sv:127.18-127.22"
+serv_immdec gen_immdec_w_eq_4.i7 w=0:0 A:src="wip.sv:125.18-125.20"
+serv_immdec gen_immdec_w_eq_4.i31 w=0:0 A:src="wip.sv:101.18-101.21"
+serv_immdec gen_immdec_w_eq_4.i30 w=0:0 A:src="wip.sv:102.18-102.21"
+serv_immdec gen_immdec_w_eq_4.i29 w=0:0 A:src="wip.sv:103.18-103.21"
+serv_immdec gen_immdec_w_eq_4.i28 w=0:0 A:src="wip.sv:104.18-104.21"
+serv_immdec gen_immdec_w_eq_4.i27 w=0:0 A:src="wip.sv:105.18-105.21"
+serv_immdec gen_immdec_w_eq_4.i26 w=0:0 A:src="wip.sv:106.18-106.21"
+serv_immdec gen_immdec_w_eq_4.i25 w=0:0 A:src="wip.sv:107.18-107.21"
+serv_immdec gen_immdec_w_eq_4.i24 w=0:0 A:src="wip.sv:108.18-108.21"
+serv_immdec gen_immdec_w_eq_4.i23 w=0:0 A:src="wip.sv:109.18-109.21"
+serv_immdec gen_immdec_w_eq_4.i22 w=0:0 A:src="wip.sv:110.18-110.21"
+serv_immdec gen_immdec_w_eq_4.i21 w=0:0 A:src="wip.sv:111.18-111.21"
+serv_immdec gen_immdec_w_eq_4.i20_2 w=0:0 A:src="wip.sv:128.18-128.23"
+serv_immdec gen_immdec_w_eq_4.i20 w=0:0 A:src="wip.sv:112.18-112.21"
+serv_immdec gen_immdec_w_eq_4.i19 w=0:0 A:src="wip.sv:113.18-113.21"
+serv_immdec gen_immdec_w_eq_4.i18 w=0:0 A:src="wip.sv:114.18-114.21"
+serv_immdec gen_immdec_w_eq_4.i17 w=0:0 A:src="wip.sv:115.18-115.21"
+serv_immdec gen_immdec_w_eq_4.i16 w=0:0 A:src="wip.sv:116.18-116.21"
+serv_immdec gen_immdec_w_eq_4.i15 w=0:0 A:src="wip.sv:117.18-117.21"
+serv_immdec gen_immdec_w_eq_4.i14 w=0:0 A:src="wip.sv:118.18-118.21"
+serv_immdec gen_immdec_w_eq_4.i13 w=0:0 A:src="wip.sv:119.18-119.21"
+serv_immdec gen_immdec_w_eq_4.i12 w=0:0 A:src="wip.sv:120.18-120.21"
+serv_immdec gen_immdec_w_eq_4.i11 w=0:0 A:src="wip.sv:121.18-121.21"
+serv_immdec gen_immdec_w_eq_4.i10 w=0:0 A:src="wip.sv:122.18-122.21"
+serv_immdec clk w=0:0 A:src="wip.sv:25.6-25.9"

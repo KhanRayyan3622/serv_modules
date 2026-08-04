@@ -1,0 +1,1 @@
+{"task": "Preparation", "fev.sh": "PASS", "llm": "Baseline setup complete. No changes to wip.tlv. No clock/reset issues except: no reset signal, clock is i_clk (bridge needed). Functional enables i_wb_en/i_cnt_en. Two nested generate-if levels on W and SHARED_RFADDR_IMM_REGS."}

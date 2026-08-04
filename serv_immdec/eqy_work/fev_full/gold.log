@@ -1,0 +1,192 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.58+89 (git sha1 75eff54b3, clang++ 18.1.8 -fPIC -O3)
+
+-- Executing script file `eqy_work/fev_full/gold.ys' --
+
+1. Executing Verilog-2005 frontend: prepared.sv
+Parsing SystemVerilog input from `prepared.sv' to AST representation.
+verilog frontend filename prepared.sv
+Storing AST representation for module `$abstract\serv_immdec'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\serv_immdec'.
+Generating RTLIL representation for module `\serv_immdec'.
+
+2.2.1. Analyzing design hierarchy..
+Top module:  \serv_immdec
+
+2.2.2. Analyzing design hierarchy..
+Top module:  \serv_immdec
+Removing unused module `$abstract\serv_immdec'.
+Removed 1 unused modules.
+
+2.3. Executing PROC pass (convert processes to netlists).
+
+2.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.3.4. Executing PROC_INIT pass (extract init attributes).
+
+2.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~6 debug messages>
+
+2.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\serv_immdec.$proc$prepared.sv:44$3'.
+     1/6: $0\gen_immdec_w_eq_1.imm11_7[4:0]
+     2/6: $0\gen_immdec_w_eq_1.imm24_20[4:0]
+     3/6: $0\gen_immdec_w_eq_1.imm30_25[5:0]
+     4/6: $0\gen_immdec_w_eq_1.imm7[0:0]
+     5/6: $0\gen_immdec_w_eq_1.imm19_12_20[8:0]
+     6/6: $0\gen_immdec_w_eq_1.imm31[0:0]
+
+2.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\serv_immdec.\gen_immdec_w_eq_1.imm31' using process `\serv_immdec.$proc$prepared.sv:44$3'.
+  created $dff cell `$procdff$35' with positive edge clock.
+Creating register for signal `\serv_immdec.\gen_immdec_w_eq_1.imm19_12_20' using process `\serv_immdec.$proc$prepared.sv:44$3'.
+  created $dff cell `$procdff$36' with positive edge clock.
+Creating register for signal `\serv_immdec.\gen_immdec_w_eq_1.imm7' using process `\serv_immdec.$proc$prepared.sv:44$3'.
+  created $dff cell `$procdff$37' with positive edge clock.
+Creating register for signal `\serv_immdec.\gen_immdec_w_eq_1.imm30_25' using process `\serv_immdec.$proc$prepared.sv:44$3'.
+  created $dff cell `$procdff$38' with positive edge clock.
+Creating register for signal `\serv_immdec.\gen_immdec_w_eq_1.imm24_20' using process `\serv_immdec.$proc$prepared.sv:44$3'.
+  created $dff cell `$procdff$39' with positive edge clock.
+Creating register for signal `\serv_immdec.\gen_immdec_w_eq_1.imm11_7' using process `\serv_immdec.$proc$prepared.sv:44$3'.
+  created $dff cell `$procdff$40' with positive edge clock.
+
+2.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 6 empty switches in `\serv_immdec.$proc$prepared.sv:44$3'.
+Removing empty process `serv_immdec.$proc$prepared.sv:44$3'.
+Cleaned up 6 empty switches.
+
+2.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_immdec.
+
+2.4. Executing FUTURE pass.
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_immdec.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_immdec..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module serv_immdec...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_immdec.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\serv_immdec'.
+Removed a total of 0 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \serv_immdec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~23 debug messages>
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \serv_immdec.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\serv_immdec'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_immdec..
+
+2.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_immdec.
+
+2.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+
+2.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_immdec..
+
+2.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.12. Executing OPT pass (performing simple optimizations).
+
+2.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module serv_immdec.
+
+2.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\serv_immdec'.
+Removed a total of 0 cells.
+
+2.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_immdec..
+
+2.12.4. Finished fast OPT passes.
+
+2.13. Printing statistics.
+
+=== serv_immdec ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       45 wires
+      150 wire bits
+       20 public wires
+       83 public wire bits
+       13 ports
+       55 port bits
+       33 cells
+        5   $and
+        6   $dff
+        1   $logic_not
+       16   $mux
+        5   $or
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module serv_immdec...
+Found and reported 0 problems.
+
+3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \serv_immdec..
+
+4. Executing CHECK pass (checking for obvious problems).
+Checking module serv_immdec...
+Found and reported 0 problems.
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing RTLIL backend.
+Output filename: eqy_work/fev_full/gold.il
+
+End of script. Logfile hash: db665542b8, CPU: user 0.02s system 0.01s, MEM: 15.38 MB peak
+Yosys 0.58+89 (git sha1 75eff54b3, clang++ 18.1.8 -fPIC -O3)
+Time spent: 22% 2x read_verilog (0 sec), 20% 5x opt_clean (0 sec), ...

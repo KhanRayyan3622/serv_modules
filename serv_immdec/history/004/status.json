@@ -1,0 +1,1 @@
+{"task": "Reset and Clock", "fev.sh": "PASS", "llm": "Added wire clk = i_clk; inside module. Replaced 3x @(posedge i_clk) with @(posedge clk). No reset signal in module - no reset changes needed. FEV passed all 3 configs."}

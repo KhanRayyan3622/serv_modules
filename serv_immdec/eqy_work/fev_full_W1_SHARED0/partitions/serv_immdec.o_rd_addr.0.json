@@ -1,0 +1,31 @@
+{
+  "partition": {
+    "index": 14,
+    "name": "serv_immdec.o_rd_addr.0",
+    "inbits": {
+      "gen_immdec_w_eq_1.gen_separate_imm_regs.rd_addr": [
+        0
+      ]
+    },
+    "outbits": {
+      "o_rd_addr": [
+        0
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_immdec.o_rd_addr.0",
+    "internal": {},
+    "unused": {},
+    "cellcount": 1,
+    "bitcount": 2
+  },
+  "gate_module": {
+    "name": "gold.serv_immdec.o_rd_addr.0",
+    "internal": {},
+    "unused": {},
+    "cellcount": 1,
+    "bitcount": 2
+  }
+}

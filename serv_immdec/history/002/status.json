@@ -1,0 +1,1 @@
+{"task": "Parameters", "fev.sh": "PASS", "llm": "3 parameter configs: fev_full.eqy (W=1,SHARED=1 default), fev_full_W1_SHARED0.eqy (W=1,SHARED=0), fev_full_W4.eqy (W=4). All 3 passed FEV. No wip.tlv changes."}

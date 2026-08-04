@@ -1,0 +1,6 @@
+{
+  "task": "Naming Conventions",
+  "fev.sh": "3: Failed to map TLV pipesignals to Verilog in fev.eqy. (See work in ./tmp/7MqWz/match)",
+  "fev_cnt": 2,
+  "llm": "signbit and dat_valid are already compliant. rename_sigs.py unusable (requires Python 3.12, system has 3.11)."
+}

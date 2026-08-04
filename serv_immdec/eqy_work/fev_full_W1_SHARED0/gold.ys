@@ -1,0 +1,7 @@
+read -sv prepared.sv
+chparam -set W 1 -set SHARED_RFADDR_IMM_REGS 0
+prep -top serv_immdec
+opt_clean
+check -initdrv
+setundef -undriven -undef
+write_rtlil eqy_work/fev_full_W1_SHARED0/gold.il

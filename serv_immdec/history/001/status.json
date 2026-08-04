@@ -1,0 +1,1 @@
+{"task": "Signal Matching", "fev.sh": "PASS", "llm": "Added 7 gold-match entries to fev_full.eqy for default params (W=1, SHARED_RFADDR_IMM_REGS=1): imm31, imm19_12_20, imm7, imm30_25, imm24_20, imm11_7, signbit. No wip.tlv changes."}

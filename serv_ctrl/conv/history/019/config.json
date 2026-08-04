@@ -1,0 +1,8 @@
+{
+  "top": "serv_ctrl",
+  "M5_configs": {
+    "W1": "--m5def cond_w_gt_1=0",
+    "W4": "--m5def cond_w_gt_1=1"
+  },
+  "default_config": "W1"
+}

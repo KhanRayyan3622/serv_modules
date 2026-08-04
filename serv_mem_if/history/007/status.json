@@ -1,0 +1,6 @@
+{
+  "task": "Naming Conventions",
+  "fev.sh": "0: All FEV runs successful! History updated.",
+  "fev_cnt": 0,
+  "llm": "signbit and dat_valid are already compliant. rename_sigs.py unusable (requires Python 3.12, system has 3.11)."
+}

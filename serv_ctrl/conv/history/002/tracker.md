@@ -1,0 +1,32 @@
+# Conversion Tracker: serv_ctrl
+
+## Task: Preparation
+
+### Module Summary
+- Module: `serv_ctrl`
+- Parameters: `RESET_STRATEGY` (string: "MINI"/"NONE"), `RESET_PC` (32-bit), `WITH_CSR` (0/1), `W` (1 or 4), `B=W-1`
+- Clock: `clk` (already correctly named — no change needed)
+- Reset: `i_rst` (positively asserted, synchronous) — used in `always @(posedge clk)`
+- No external includes; module is self-contained
+- No tri-states
+
+### Issues Noted
+- **Tabs**: 27 lines contain tab characters — to be handled in Task: No Tabs
+- **`initial` block**: `initial if (RESET_STRATEGY == "NONE") o_ibus_adr = RESET_PC;` — simulation-only initialization; not directly TL-Verilog compatible. Relevant only when RESET_STRATEGY=="NONE".
+- **Generate blocks** (3 total — to be simplified in Task: Simplify Code Generation):
+  1. `if (W==1) / else if (W==4)` — assigns `plus_4`
+  2. `if (|WITH_CSR)` + nested `if (W==1)/else if (W==4)` — assigns `new_pc`
+  3. `if (W>1)` — assigns upper bits of `pc_plus_offset_aligned`, `pc_plus_offset_cy_r_w`, `pc_plus_4_cy_r_w`
+- **Split vector assignments** (to be handled in Task: Eliminate Split Assignments):
+  - `pc_plus_offset_aligned[B:1]` and `pc_plus_offset_aligned[0]` assigned separately
+  - `pc_plus_offset_cy_r_w[B:1]` and `pc_plus_offset_cy_r_w[0]` assigned separately
+  - `pc_plus_4_cy_r_w[B:1]` and `pc_plus_4_cy_r_w[0]` assigned separately
+- **`i_pc_en` clock enable**: functionally gates updates to `o_ibus_adr`, `pc_plus_4_cy_r`, `pc_plus_offset_cy_r` — will use TL-Verilog `?$i_pc_en` when-condition
+- No asynchronous reset; no reset synchronizer needed
+- No changes to `prepared.sv` required
+
+### FEV Results
+| Task | fev.sh result |
+|------|--------------|
+| Preparation | PASS (0: All FEV runs successful) |
+| Signal Matching | PASS (0: All FEV runs successful) |

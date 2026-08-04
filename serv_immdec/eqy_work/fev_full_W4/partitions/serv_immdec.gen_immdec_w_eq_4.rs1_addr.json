@@ -1,0 +1,56 @@
+{
+  "partition": {
+    "index": 24,
+    "name": "serv_immdec.gen_immdec_w_eq_4.rs1_addr",
+    "inbits": {
+      "i_clk": [
+        0
+      ],
+      "i_wb_en": [
+        0
+      ],
+      "i_wb_rdt": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "o_rs1_addr": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "outbits": {
+      "gen_immdec_w_eq_4.rs1_addr": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_immdec.gen_immdec_w_eq_4.rs1_addr",
+    "internal": {},
+    "unused": {},
+    "cellcount": 2,
+    "bitcount": 22
+  },
+  "gate_module": {
+    "name": "gold.serv_immdec.gen_immdec_w_eq_4.rs1_addr",
+    "internal": {
+      "clk": [
+        0
+      ]
+    },
+    "unused": {},
+    "cellcount": 3,
+    "bitcount": 23
+  }
+}

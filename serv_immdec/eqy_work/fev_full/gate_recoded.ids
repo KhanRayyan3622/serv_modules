@@ -1,0 +1,22 @@
+serv_immdec . A:src="wip.sv:3.1-188.10" A:top=1 A:dynports=1
+serv_immdec o_rs2_addr w=4:0 A:src="wip.sv:17.22-17.32" P=O
+serv_immdec o_rs1_addr w=4:0 A:src="wip.sv:16.22-16.32" P=O
+serv_immdec o_rd_addr w=4:0 A:src="wip.sv:15.22-15.31" P=O
+serv_immdec o_imm w=0:0 A:single_bit_vector=1 A:src="wip.sv:20.24-20.29" P=O
+serv_immdec o_csr_imm w=0:0 A:single_bit_vector=1 A:src="wip.sv:19.24-19.33" P=O
+serv_immdec i_wb_rdt w=31:7 A:src="wip.sv:23.22-23.30" P=I
+serv_immdec i_wb_en w=0:0 A:src="wip.sv:22.21-22.28" P=I
+serv_immdec i_immdec_en w=3:0 A:src="wip.sv:12.22-12.33" P=I
+serv_immdec i_ctrl w=3:0 A:src="wip.sv:14.22-14.28" P=I
+serv_immdec i_csr_imm_en w=0:0 A:src="wip.sv:13.21-13.33" P=I
+serv_immdec i_cnt_en w=0:0 A:src="wip.sv:9.21-9.29" P=I
+serv_immdec i_cnt_done w=0:0 A:src="wip.sv:10.21-10.31" P=I
+serv_immdec i_clk w=0:0 A:src="wip.sv:7.21-7.26" P=I
+serv_immdec gen_immdec_w_eq_1.signbit w=0:0 A:src="wip.sv:39.15-39.22"
+serv_immdec gen_immdec_w_eq_1.imm7 w=0:0 A:src="wip.sv:32.16-32.20"
+serv_immdec gen_immdec_w_eq_1.imm31 w=0:0 A:src="wip.sv:29.18-29.23"
+serv_immdec gen_immdec_w_eq_1.imm30_25 w=5:0 A:src="wip.sv:33.15-33.23"
+serv_immdec gen_immdec_w_eq_1.imm24_20 w=4:0 A:src="wip.sv:34.15-34.23"
+serv_immdec gen_immdec_w_eq_1.imm19_12_20 w=8:0 A:src="wip.sv:31.15-31.26"
+serv_immdec gen_immdec_w_eq_1.imm11_7 w=4:0 A:src="wip.sv:35.15-35.22"
+serv_immdec clk w=0:0 A:src="wip.sv:25.6-25.9"

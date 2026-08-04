@@ -1,0 +1,1 @@
+{"task": "Simplify Code Generation", "fev.sh": "PASS", "llm": "No changes made. Both generate-if chains are poor candidates. Remaining M5 conditions: if(W==1) and if(SHARED_RFADDR_IMM_REGS)."}

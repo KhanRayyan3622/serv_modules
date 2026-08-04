@@ -1,0 +1,1 @@
+{"task": "If/Else and Case to Ternary", "fev.sh": "PASS", "llm": "Converted all 3 always blocks to ternary with explicit recirculation. i_cnt_en-first priority in gen_separate_imm_regs and gen_immdec_w_eq_4. FEV passed all 3 configs."}

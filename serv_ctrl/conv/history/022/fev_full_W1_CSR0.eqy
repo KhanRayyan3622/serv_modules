@@ -1,0 +1,71 @@
+############################################
+# GOLDEN DESIGN
+############################################
+[gold]
+read_verilog -sv -formal prepared.sv
+
+############################################
+# UPDATED / GATE DESIGN
+############################################
+[gate]
+read_verilog -sv -formal wip_W1.sv
+
+[script]
+chparam -set W 1 -set WITH_CSR 0
+#prep -top serv_ctrl -flatten
+hierarchy -top serv_ctrl -check
+flatten
+proc -ifx
+#splitnets -ports
+clean
+setundef -anyseq
+#sim -w -clock clk -reset reset -rstlen 10 -n 10
+
+
+############################################
+# MATCHING / PARTITIONING HINTS
+############################################
+# The below section should be formatted as:
+# [match serv_ctrl]
+# gold-match <gold_signal> <gate_signal>
+# ...
+# And should be followed by a blank line, marking the end of the section.
+# Gate names may use TL-Verilog pipesignal references, which will be mapped by `fev.sh`.
+[match serv_ctrl]
+gold-match pc_plus_4 DEFAULT_pc_plus4_a0
+gold-match pc_plus_4_cy DEFAULT_pc_plus4_cy_a0
+gold-match pc_plus_4_cy_r DEFAULT_pc_plus4_cy_r_a0
+gold-match pc_plus_4_cy_r_w DEFAULT_pc_plus4_cy_r_w_a0
+gold-match pc_plus_offset DEFAULT_pc_plus_offset_a0
+gold-match pc_plus_offset_cy DEFAULT_pc_plus_offset_cy_a0
+gold-match pc_plus_offset_cy_r DEFAULT_pc_plus_offset_cy_r_a0
+gold-match pc_plus_offset_cy_r_w DEFAULT_pc_plus_offset_cy_r_w_a0
+gold-match pc_plus_offset_aligned DEFAULT_pc_plus_offset_aligned_a0
+gold-match plus_4 DEFAULT_plus4_a0
+gold-match pc DEFAULT_pc_a0
+gold-match new_pc DEFAULT_new_pc_a0
+gold-match offset_a DEFAULT_offset_a_a0
+gold-match offset_b DEFAULT_offset_b_a0
+
+[collect *]
+# Let EQY partition automatically.
+# If you want to force grouping by register name patterns, you can uncomment:
+# group *
+
+[partition *]
+# It can be useful to group outputs to avoid output cut points if outputs are used internally.
+name outputs o_.*
+
+
+############################################
+# STRATEGIES
+############################################
+# Disabled due to https://github.com/YosysHQ/eqy/issues/83
+#[strategy fast_sat]
+#use sat
+#depth 10
+
+[strategy sby_seq]
+use sby
+depth 20
+engine smtbmc

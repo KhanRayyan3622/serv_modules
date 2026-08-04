@@ -1,0 +1,6 @@
+{
+  "task": "Simplify Code Generation",
+  "fev.sh": "0: All FEV runs successful! History updated.",
+  "fev_cnt": 0,
+  "llm": "Plan: eliminate block1 (plus_4 W==1/W==4) and block2 (new_pc WITH_CSR + W==1/W==4) via intermediates+ternary. Keep block3 (W>1 upper bits) — [B:1] invalid for W=1."
+}

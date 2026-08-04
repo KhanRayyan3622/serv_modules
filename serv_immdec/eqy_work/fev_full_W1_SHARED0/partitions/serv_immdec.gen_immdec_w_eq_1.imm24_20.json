@@ -1,0 +1,55 @@
+{
+  "partition": {
+    "index": 22,
+    "name": "serv_immdec.gen_immdec_w_eq_1.imm24_20",
+    "inbits": {
+      "gen_immdec_w_eq_1.imm30_25": [
+        0
+      ],
+      "i_clk": [
+        0
+      ],
+      "i_cnt_en": [
+        0
+      ],
+      "i_wb_en": [
+        0
+      ],
+      "i_wb_rdt": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "outbits": {
+      "gen_immdec_w_eq_1.imm24_20": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "crossbits": {}
+  },
+  "gold_module": {
+    "name": "gold.serv_immdec.gen_immdec_w_eq_1.imm24_20",
+    "internal": {},
+    "unused": {},
+    "cellcount": 3,
+    "bitcount": 24
+  },
+  "gate_module": {
+    "name": "gold.serv_immdec.gen_immdec_w_eq_1.imm24_20",
+    "internal": {
+      "clk": [
+        0
+      ]
+    },
+    "unused": {},
+    "cellcount": 4,
+    "bitcount": 25
+  }
+}

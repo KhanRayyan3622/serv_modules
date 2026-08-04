@@ -1,0 +1,6 @@
+{
+  "task": "Parameters",
+  "fev.sh": "0: All FEV runs successful! History updated.",
+  "fev_cnt": 0,
+  "llm": "Added fev_full_NO_CSR.eqy (WITH_CSR=0) and fev_full_W8.eqy (W=8,B=7). All 3 FEV configs pass."
+}

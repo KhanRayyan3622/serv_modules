@@ -1,0 +1,1690 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.58+89 (git sha1 75eff54b3, clang++ 18.1.8 -fPIC -O3)
+
+-- Executing script file `partition.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: combined.il
+
+2. Executing INSBUF pass (insert buffer cells for connected wires).
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$245: \i_clk -> \clk
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$246: \gen_immdec_w_eq_4.i15 -> \o_csr_imm [0]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$247: \gen_immdec_w_eq_4.i16 -> \o_csr_imm [1]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$248: \gen_immdec_w_eq_4.i17 -> \o_csr_imm [2]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$249: \gen_immdec_w_eq_4.i18 -> \o_csr_imm [3]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$250: \gen_immdec_w_eq_4.rd_addr [0] -> \o_rd_addr [0]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$251: \gen_immdec_w_eq_4.rd_addr [1] -> \o_rd_addr [1]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$252: \gen_immdec_w_eq_4.rd_addr [2] -> \o_rd_addr [2]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$253: \gen_immdec_w_eq_4.rd_addr [3] -> \o_rd_addr [3]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$254: \gen_immdec_w_eq_4.rd_addr [4] -> \o_rd_addr [4]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$255: \gen_immdec_w_eq_4.rs1_addr [0] -> \o_rs1_addr [0]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$256: \gen_immdec_w_eq_4.rs1_addr [1] -> \o_rs1_addr [1]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$257: \gen_immdec_w_eq_4.rs1_addr [2] -> \o_rs1_addr [2]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$258: \gen_immdec_w_eq_4.rs1_addr [3] -> \o_rs1_addr [3]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$259: \gen_immdec_w_eq_4.rs1_addr [4] -> \o_rs1_addr [4]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$260: \gen_immdec_w_eq_4.rs2_addr [0] -> \o_rs2_addr [0]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$261: \gen_immdec_w_eq_4.rs2_addr [1] -> \o_rs2_addr [1]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$262: \gen_immdec_w_eq_4.rs2_addr [2] -> \o_rs2_addr [2]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$263: \gen_immdec_w_eq_4.rs2_addr [3] -> \o_rs2_addr [3]
+Add gate.serv_immdec/$auto$insbuf.cc:97:execute$264: \gen_immdec_w_eq_4.rs2_addr [4] -> \o_rs2_addr [4]
+Rewrite gate.serv_immdec/$procdff$153/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$154/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$155/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$156/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$157/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$158/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$159/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$160/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$161/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$162/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$163/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$164/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$165/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$166/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$167/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$168/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$169/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$170/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$171/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$172/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$173/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$174/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$175/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$176/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$177/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$178/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$179/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$180/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$181/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$procdff$182/CLK: \i_clk -> \clk
+Rewrite gate.serv_immdec/$ternary$wip.sv:146$92/B: \gen_immdec_w_eq_4.i15 -> \o_csr_imm [0]
+Rewrite gate.serv_immdec/$ternary$wip.sv:147$93/A: \gen_immdec_w_eq_4.i15 -> \o_csr_imm [0]
+Rewrite gate.serv_immdec/$ternary$wip.sv:155$109/B: \gen_immdec_w_eq_4.i18 -> \o_csr_imm [3]
+Rewrite gate.serv_immdec/$ternary$wip.sv:156$111/A: \gen_immdec_w_eq_4.i18 -> \o_csr_imm [3]
+Rewrite gate.serv_immdec/$ternary$wip.sv:163$124/B: \gen_immdec_w_eq_4.i17 -> \o_csr_imm [2]
+Rewrite gate.serv_immdec/$ternary$wip.sv:164$126/A: \gen_immdec_w_eq_4.i17 -> \o_csr_imm [2]
+Rewrite gate.serv_immdec/$ternary$wip.sv:172$141/B: \gen_immdec_w_eq_4.i16 -> \o_csr_imm [1]
+Rewrite gate.serv_immdec/$ternary$wip.sv:173$143/A: \gen_immdec_w_eq_4.i16 -> \o_csr_imm [1]
+Rewrite gate.serv_immdec/$ternary$wip.sv:175$145/A: \gen_immdec_w_eq_4.rd_addr -> \o_rd_addr
+Rewrite gate.serv_immdec/$ternary$wip.sv:176$146/A: \gen_immdec_w_eq_4.rs1_addr -> \o_rs1_addr
+Rewrite gate.serv_immdec/$ternary$wip.sv:177$147/A: \gen_immdec_w_eq_4.rs2_addr -> \o_rs2_addr
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$265: \gen_immdec_w_eq_4.i15 -> \o_csr_imm [0]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$266: \gen_immdec_w_eq_4.i16 -> \o_csr_imm [1]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$267: \gen_immdec_w_eq_4.i17 -> \o_csr_imm [2]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$268: \gen_immdec_w_eq_4.i18 -> \o_csr_imm [3]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$269: \gen_immdec_w_eq_4.rd_addr [0] -> \o_rd_addr [0]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$270: \gen_immdec_w_eq_4.rd_addr [1] -> \o_rd_addr [1]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$271: \gen_immdec_w_eq_4.rd_addr [2] -> \o_rd_addr [2]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$272: \gen_immdec_w_eq_4.rd_addr [3] -> \o_rd_addr [3]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$273: \gen_immdec_w_eq_4.rd_addr [4] -> \o_rd_addr [4]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$274: \gen_immdec_w_eq_4.rs1_addr [0] -> \o_rs1_addr [0]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$275: \gen_immdec_w_eq_4.rs1_addr [1] -> \o_rs1_addr [1]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$276: \gen_immdec_w_eq_4.rs1_addr [2] -> \o_rs1_addr [2]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$277: \gen_immdec_w_eq_4.rs1_addr [3] -> \o_rs1_addr [3]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$278: \gen_immdec_w_eq_4.rs1_addr [4] -> \o_rs1_addr [4]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$279: \gen_immdec_w_eq_4.rs2_addr [0] -> \o_rs2_addr [0]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$280: \gen_immdec_w_eq_4.rs2_addr [1] -> \o_rs2_addr [1]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$281: \gen_immdec_w_eq_4.rs2_addr [2] -> \o_rs2_addr [2]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$282: \gen_immdec_w_eq_4.rs2_addr [3] -> \o_rs2_addr [3]
+Add gold.serv_immdec/$auto$insbuf.cc:97:execute$283: \gen_immdec_w_eq_4.rs2_addr [4] -> \o_rs2_addr [4]
+Rewrite gold.serv_immdec/$procmux$103/B: \gen_immdec_w_eq_4.i15 -> \o_csr_imm [0]
+Rewrite gold.serv_immdec/$procmux$147/A: \gen_immdec_w_eq_4.rs2_addr -> \o_rs2_addr
+Rewrite gold.serv_immdec/$procmux$149/A: \gen_immdec_w_eq_4.rs1_addr -> \o_rs1_addr
+Rewrite gold.serv_immdec/$procmux$151/A: \gen_immdec_w_eq_4.rd_addr -> \o_rd_addr
+Rewrite gold.serv_immdec/$procmux$71/B: \gen_immdec_w_eq_4.i16 -> \o_csr_imm [1]
+Rewrite gold.serv_immdec/$procmux$75/B: \gen_immdec_w_eq_4.i17 -> \o_csr_imm [2]
+Rewrite gold.serv_immdec/$procmux$79/B: \gen_immdec_w_eq_4.i18 -> \o_csr_imm [3]
+Rewrite gold.serv_immdec/$procmux$81/A: \gen_immdec_w_eq_4.i15 -> \o_csr_imm [0]
+Rewrite gold.serv_immdec/$procmux$85/A: \gen_immdec_w_eq_4.i16 -> \o_csr_imm [1]
+Rewrite gold.serv_immdec/$procmux$89/A: \gen_immdec_w_eq_4.i17 -> \o_csr_imm [2]
+Rewrite gold.serv_immdec/$procmux$93/A: \gen_immdec_w_eq_4.i18 -> \o_csr_imm [3]
+
+3. Executing EQY PARTITION task.
+
+3.1. Processing module pair gold.serv_immdec / gate.serv_immdec.
+
+3.1.1. Processing matched IDs for module serv_immdec.
+
+3.1.2. Create fragment partitions for module serv_immdec.
+Adding output bit \o_rs2_addr [4] to partition 0.
+Adding output bit \o_rs2_addr [3] to partition 1.
+Adding output bit \o_rs2_addr [2] to partition 2.
+Adding output bit \o_rs2_addr [1] to partition 3.
+Adding output bit \o_rs2_addr [0] to partition 4.
+Adding output bit \o_rs1_addr [4] to partition 5.
+Adding output bit \o_rs1_addr [3] to partition 6.
+Adding output bit \o_rs1_addr [2] to partition 7.
+Adding output bit \o_rs1_addr [1] to partition 8.
+Adding output bit \o_rs1_addr [0] to partition 9.
+Adding output bit \o_rd_addr [4] to partition 10.
+Adding output bit \o_rd_addr [3] to partition 11.
+Adding output bit \o_rd_addr [2] to partition 12.
+Adding output bit \o_rd_addr [1] to partition 13.
+Adding output bit \o_rd_addr [0] to partition 14.
+Adding output bit \o_imm [3] to partition 15.
+Adding output bit \o_imm [2] to partition 16.
+Adding output bit \o_imm [1] to partition 17.
+Adding output bit \o_imm [0] to partition 18.
+Adding output bit \o_csr_imm [3] to partition 19.
+Adding output bit \o_csr_imm [2] to partition 20.
+Adding output bit \o_csr_imm [1] to partition 21.
+Adding output bit \o_csr_imm [0] to partition 22.
+Adding output bit \gen_immdec_w_eq_4.rs2_addr [4] to partition 23.
+Adding output bit \gen_immdec_w_eq_4.rs2_addr [3] to partition 23.
+Adding output bit \gen_immdec_w_eq_4.rs2_addr [2] to partition 23.
+Adding output bit \gen_immdec_w_eq_4.rs2_addr [1] to partition 23.
+Adding output bit \gen_immdec_w_eq_4.rs2_addr [0] to partition 23.
+Adding output bit \gen_immdec_w_eq_4.rs1_addr [4] to partition 24.
+Adding output bit \gen_immdec_w_eq_4.rs1_addr [3] to partition 24.
+Adding output bit \gen_immdec_w_eq_4.rs1_addr [2] to partition 24.
+Adding output bit \gen_immdec_w_eq_4.rs1_addr [1] to partition 24.
+Adding output bit \gen_immdec_w_eq_4.rs1_addr [0] to partition 24.
+Adding output bit \gen_immdec_w_eq_4.rd_addr [4] to partition 25.
+Adding output bit \gen_immdec_w_eq_4.rd_addr [3] to partition 25.
+Adding output bit \gen_immdec_w_eq_4.rd_addr [2] to partition 25.
+Adding output bit \gen_immdec_w_eq_4.rd_addr [1] to partition 25.
+Adding output bit \gen_immdec_w_eq_4.rd_addr [0] to partition 25.
+Adding output bit \gen_immdec_w_eq_4.i20_2 to partition 26.
+Adding output bit \gen_immdec_w_eq_4.i7_2 to partition 27.
+Adding output bit \gen_immdec_w_eq_4.i31 to partition 28.
+Adding output bit \gen_immdec_w_eq_4.i30 to partition 29.
+Adding output bit \gen_immdec_w_eq_4.i29 to partition 30.
+Adding output bit \gen_immdec_w_eq_4.i28 to partition 31.
+Adding output bit \gen_immdec_w_eq_4.i27 to partition 32.
+Adding output bit \gen_immdec_w_eq_4.i26 to partition 33.
+Adding output bit \gen_immdec_w_eq_4.i25 to partition 34.
+Adding output bit \gen_immdec_w_eq_4.i24 to partition 35.
+Adding output bit \gen_immdec_w_eq_4.i23 to partition 36.
+Adding output bit \gen_immdec_w_eq_4.i22 to partition 37.
+Adding output bit \gen_immdec_w_eq_4.i21 to partition 38.
+Adding output bit \gen_immdec_w_eq_4.i20 to partition 39.
+Adding output bit \gen_immdec_w_eq_4.i19 to partition 40.
+Adding output bit \gen_immdec_w_eq_4.i18 to partition 41.
+Adding output bit \gen_immdec_w_eq_4.i17 to partition 42.
+Adding output bit \gen_immdec_w_eq_4.i16 to partition 43.
+Adding output bit \gen_immdec_w_eq_4.i15 to partition 44.
+Adding output bit \gen_immdec_w_eq_4.i14 to partition 45.
+Adding output bit \gen_immdec_w_eq_4.i13 to partition 46.
+Adding output bit \gen_immdec_w_eq_4.i12 to partition 47.
+Adding output bit \gen_immdec_w_eq_4.i11 to partition 48.
+Adding output bit \gen_immdec_w_eq_4.i10 to partition 49.
+Adding output bit \gen_immdec_w_eq_4.i9 to partition 50.
+Adding output bit \gen_immdec_w_eq_4.i8 to partition 51.
+Adding output bit \gen_immdec_w_eq_4.i7 to partition 52.
+Adding output bit \gen_immdec_w_eq_4.signbit to partition 53.
+
+Final list of fragment partitions:
+  0 \o_rs2_addr [4] <= \gen_immdec_w_eq_4.rs2_addr [4]
+  1 \o_rs2_addr [3] <= \gen_immdec_w_eq_4.rs2_addr [3]
+  2 \o_rs2_addr [2] <= \gen_immdec_w_eq_4.rs2_addr [2]
+  3 \o_rs2_addr [1] <= \gen_immdec_w_eq_4.rs2_addr [1]
+  4 \o_rs2_addr [0] <= \gen_immdec_w_eq_4.rs2_addr [0]
+  5 \o_rs1_addr [4] <= \gen_immdec_w_eq_4.rs1_addr [4]
+  6 \o_rs1_addr [3] <= \gen_immdec_w_eq_4.rs1_addr [3]
+  7 \o_rs1_addr [2] <= \gen_immdec_w_eq_4.rs1_addr [2]
+  8 \o_rs1_addr [1] <= \gen_immdec_w_eq_4.rs1_addr [1]
+  9 \o_rs1_addr [0] <= \gen_immdec_w_eq_4.rs1_addr [0]
+  10 \o_rd_addr [4] <= \gen_immdec_w_eq_4.rd_addr [4]
+  11 \o_rd_addr [3] <= \gen_immdec_w_eq_4.rd_addr [3]
+  12 \o_rd_addr [2] <= \gen_immdec_w_eq_4.rd_addr [2]
+  13 \o_rd_addr [1] <= \gen_immdec_w_eq_4.rd_addr [1]
+  14 \o_rd_addr [0] <= \gen_immdec_w_eq_4.rd_addr [0]
+  15 \o_imm [3] <= \i_cnt_done \gen_immdec_w_eq_4.signbit \i_ctrl [0] \gen_immdec_w_eq_4.i10 \gen_immdec_w_eq_4.i23
+  16 \o_imm [2] <= \i_ctrl [0] \gen_immdec_w_eq_4.i9 \gen_immdec_w_eq_4.i22
+  17 \o_imm [1] <= \i_ctrl [0] \gen_immdec_w_eq_4.i8 \gen_immdec_w_eq_4.i21
+  18 \o_imm [0] <= \i_ctrl [0] \gen_immdec_w_eq_4.i7_2 \gen_immdec_w_eq_4.i20_2
+  19 \o_csr_imm [3] <= \gen_immdec_w_eq_4.i18
+  20 \o_csr_imm [2] <= \gen_immdec_w_eq_4.i17
+  21 \o_csr_imm [1] <= \gen_immdec_w_eq_4.i16
+  22 \o_csr_imm [0] <= \gen_immdec_w_eq_4.i15
+  23 \gen_immdec_w_eq_4.rs2_addr [0] \gen_immdec_w_eq_4.rs2_addr [1] \gen_immdec_w_eq_4.rs2_addr [2] \gen_immdec_w_eq_4.rs2_addr [3] \gen_immdec_w_eq_4.rs2_addr [4] <= \i_wb_en \i_wb_rdt [17] \i_wb_rdt [16] \i_wb_rdt [15] \i_wb_rdt [14] \i_wb_rdt [13] \o_rs2_addr [4] \o_rs2_addr [3] \o_rs2_addr [2] \o_rs2_addr [1] \o_rs2_addr [0] \i_clk
+  24 \gen_immdec_w_eq_4.rs1_addr [0] \gen_immdec_w_eq_4.rs1_addr [1] \gen_immdec_w_eq_4.rs1_addr [2] \gen_immdec_w_eq_4.rs1_addr [3] \gen_immdec_w_eq_4.rs1_addr [4] <= \i_wb_en \i_wb_rdt [12] \i_wb_rdt [11] \i_wb_rdt [10] \i_wb_rdt [9] \i_wb_rdt [8] \o_rs1_addr [4] \o_rs1_addr [3] \o_rs1_addr [2] \o_rs1_addr [1] \o_rs1_addr [0] \i_clk
+  25 \gen_immdec_w_eq_4.rd_addr [0] \gen_immdec_w_eq_4.rd_addr [1] \gen_immdec_w_eq_4.rd_addr [2] \gen_immdec_w_eq_4.rd_addr [3] \gen_immdec_w_eq_4.rd_addr [4] <= \i_wb_en \i_wb_rdt [4] \i_wb_rdt [3] \i_wb_rdt [2] \i_wb_rdt [1] \i_wb_rdt [0] \o_rd_addr [4] \o_rd_addr [3] \o_rd_addr [2] \o_rd_addr [1] \o_rd_addr [0] \i_clk
+  26 \gen_immdec_w_eq_4.i20_2 <= \i_cnt_en \gen_immdec_w_eq_4.i24 \i_wb_en \i_wb_rdt [13] \i_clk
+  27 \gen_immdec_w_eq_4.i7_2 <= \i_cnt_en \gen_immdec_w_eq_4.i11 \i_wb_en \i_wb_rdt [0] \i_clk
+  28 \gen_immdec_w_eq_4.i31 <= \i_wb_en \i_wb_rdt [24] \i_clk
+  29 \gen_immdec_w_eq_4.i30 <= \i_cnt_en \i_ctrl [2] \i_ctrl [1] \gen_immdec_w_eq_4.signbit \gen_immdec_w_eq_4.i14 \i_wb_en \i_wb_rdt [23] \i_clk
+  30 \gen_immdec_w_eq_4.i29 <= \i_cnt_en \i_ctrl [2] \i_ctrl [1] \gen_immdec_w_eq_4.signbit \gen_immdec_w_eq_4.i13 \i_wb_en \i_wb_rdt [22] \i_clk
+  31 \gen_immdec_w_eq_4.i28 <= \i_cnt_en \i_ctrl [2] \i_ctrl [1] \gen_immdec_w_eq_4.signbit \gen_immdec_w_eq_4.i12 \i_wb_en \i_wb_rdt [21] \i_clk
+  32 \gen_immdec_w_eq_4.i27 <= \i_cnt_en \i_ctrl [2] \gen_immdec_w_eq_4.i7 \i_ctrl [1] \gen_immdec_w_eq_4.signbit \gen_immdec_w_eq_4.i20 \i_wb_en \i_wb_rdt [20] \i_clk
+  33 \gen_immdec_w_eq_4.i26 <= \i_cnt_en \gen_immdec_w_eq_4.i30 \i_wb_en \i_wb_rdt [19] \i_clk
+  34 \gen_immdec_w_eq_4.i25 <= \i_cnt_en \gen_immdec_w_eq_4.i29 \i_wb_en \i_wb_rdt [18] \i_clk
+  35 \gen_immdec_w_eq_4.i24 <= \i_cnt_en \gen_immdec_w_eq_4.i28 \i_wb_en \i_wb_rdt [17] \i_clk
+  36 \gen_immdec_w_eq_4.i23 <= \i_cnt_en \gen_immdec_w_eq_4.i27 \i_wb_en \i_wb_rdt [16] \i_clk
+  37 \gen_immdec_w_eq_4.i22 <= \i_cnt_en \gen_immdec_w_eq_4.i26 \i_wb_en \i_wb_rdt [15] \i_clk
+  38 \gen_immdec_w_eq_4.i21 <= \i_cnt_en \gen_immdec_w_eq_4.i25 \i_wb_en \i_wb_rdt [14] \i_clk
+  39 \gen_immdec_w_eq_4.i20 <= \i_cnt_en \o_csr_imm [0] \i_wb_en \i_wb_rdt [13] \i_clk
+  40 \gen_immdec_w_eq_4.i19 <= \i_cnt_en \i_ctrl [3] \gen_immdec_w_eq_4.signbit \gen_immdec_w_eq_4.i23 \i_wb_en \i_wb_rdt [12] \i_clk
+  41 \gen_immdec_w_eq_4.i18 <= \i_cnt_en \i_ctrl [3] \gen_immdec_w_eq_4.signbit \gen_immdec_w_eq_4.i22 \i_wb_en \i_wb_rdt [11] \o_csr_imm [3] \i_clk
+  42 \gen_immdec_w_eq_4.i17 <= \i_cnt_en \i_ctrl [3] \gen_immdec_w_eq_4.signbit \gen_immdec_w_eq_4.i21 \i_wb_en \i_wb_rdt [10] \o_csr_imm [2] \i_clk
+  43 \gen_immdec_w_eq_4.i16 <= \i_cnt_en \i_ctrl [3] \gen_immdec_w_eq_4.signbit \gen_immdec_w_eq_4.i20_2 \i_wb_en \i_wb_rdt [9] \o_csr_imm [1] \i_clk
+  44 \gen_immdec_w_eq_4.i15 <= \i_cnt_en \gen_immdec_w_eq_4.i19 \i_wb_en \i_wb_rdt [8] \o_csr_imm [0] \i_clk
+  45 \gen_immdec_w_eq_4.i14 <= \i_cnt_en \o_csr_imm [3] \i_wb_en \i_wb_rdt [7] \i_clk
+  46 \gen_immdec_w_eq_4.i13 <= \i_cnt_en \o_csr_imm [2] \i_wb_en \i_wb_rdt [6] \i_clk
+  47 \gen_immdec_w_eq_4.i12 <= \i_cnt_en \o_csr_imm [1] \i_wb_en \i_wb_rdt [5] \i_clk
+  48 \gen_immdec_w_eq_4.i11 <= \i_cnt_en \gen_immdec_w_eq_4.i28 \i_wb_en \i_wb_rdt [4] \i_clk
+  49 \gen_immdec_w_eq_4.i10 <= \i_cnt_en \gen_immdec_w_eq_4.i27 \i_wb_en \i_wb_rdt [3] \i_clk
+  50 \gen_immdec_w_eq_4.i9 <= \i_cnt_en \gen_immdec_w_eq_4.i26 \i_wb_en \i_wb_rdt [2] \i_clk
+  51 \gen_immdec_w_eq_4.i8 <= \i_cnt_en \gen_immdec_w_eq_4.i25 \i_wb_en \i_wb_rdt [1] \i_clk
+  52 \gen_immdec_w_eq_4.i7 <= \i_cnt_en \gen_immdec_w_eq_4.signbit \i_wb_en \i_wb_rdt [0] \i_clk
+  53 \gen_immdec_w_eq_4.signbit <= \i_csr_imm_en \gen_immdec_w_eq_4.i31
+
+3.1.3. Execute partitioning commands for module serv_immdec.
+
+Amending partitions:
+Execute queued amend rules.
+Find automatic amend rules.
+  Checking partition 0:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 1:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 2:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 3:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 4:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 5:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 6:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 7:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 8:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 9:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 10:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 11:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 12:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 13:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 14:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 15:
+    Found 3 po matches and 0 auto/pi matches.
+  Checking partition 16:
+    Found 2 po matches and 0 auto/pi matches.
+  Checking partition 17:
+    Found 2 po matches and 0 auto/pi matches.
+  Checking partition 18:
+    Found 2 po matches and 0 auto/pi matches.
+  Checking partition 19:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 20:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 21:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 22:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 23:
+    Found 5 po matches and 0 auto/pi matches.
+  Checking partition 24:
+    Found 5 po matches and 0 auto/pi matches.
+  Checking partition 25:
+    Found 5 po matches and 0 auto/pi matches.
+  Checking partition 26:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 27:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 28:
+    Found 0 po matches and 0 auto/pi matches.
+  Checking partition 29:
+    Found 2 po matches and 0 auto/pi matches.
+  Checking partition 30:
+    Found 2 po matches and 0 auto/pi matches.
+  Checking partition 31:
+    Found 2 po matches and 0 auto/pi matches.
+  Checking partition 32:
+    Found 3 po matches and 0 auto/pi matches.
+  Checking partition 33:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 34:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 35:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 36:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 37:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 38:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 39:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 40:
+    Found 2 po matches and 0 auto/pi matches.
+  Checking partition 41:
+    Found 3 po matches and 0 auto/pi matches.
+  Checking partition 42:
+    Found 3 po matches and 0 auto/pi matches.
+  Checking partition 43:
+    Found 3 po matches and 0 auto/pi matches.
+  Checking partition 44:
+    Found 2 po matches and 0 auto/pi matches.
+  Checking partition 45:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 46:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 47:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 48:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 49:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 50:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 51:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 52:
+    Found 1 po matches and 0 auto/pi matches.
+  Checking partition 53:
+    Found 1 po matches and 0 auto/pi matches.
+
+Assigning partition names:
+Automatically naming partition 0 'o_rs2_addr.4' using a PO name: o_rs2_addr[4]
+Automatically naming partition 1 'o_rs2_addr.3' using a PO name: o_rs2_addr[3]
+Automatically naming partition 2 'o_rs2_addr.2' using a PO name: o_rs2_addr[2]
+Automatically naming partition 3 'o_rs2_addr.1' using a PO name: o_rs2_addr[1]
+Automatically naming partition 4 'o_rs2_addr.0' using a PO name: o_rs2_addr[0]
+Automatically naming partition 5 'o_rs1_addr.4' using a PO name: o_rs1_addr[4]
+Automatically naming partition 6 'o_rs1_addr.3' using a PO name: o_rs1_addr[3]
+Automatically naming partition 7 'o_rs1_addr.2' using a PO name: o_rs1_addr[2]
+Automatically naming partition 8 'o_rs1_addr.1' using a PO name: o_rs1_addr[1]
+Automatically naming partition 9 'o_rs1_addr.0' using a PO name: o_rs1_addr[0]
+Automatically naming partition 10 'o_rd_addr.4' using a PO name: o_rd_addr[4]
+Automatically naming partition 11 'o_rd_addr.3' using a PO name: o_rd_addr[3]
+Automatically naming partition 12 'o_rd_addr.2' using a PO name: o_rd_addr[2]
+Automatically naming partition 13 'o_rd_addr.1' using a PO name: o_rd_addr[1]
+Automatically naming partition 14 'o_rd_addr.0' using a PO name: o_rd_addr[0]
+Automatically naming partition 15 'o_imm.3' using a PO name: o_imm[3]
+Automatically naming partition 16 'o_imm.2' using a PO name: o_imm[2]
+Automatically naming partition 17 'o_imm.1' using a PO name: o_imm[1]
+Automatically naming partition 18 'o_imm.0' using a PO name: o_imm[0]
+Automatically naming partition 19 'o_csr_imm.3' using a PO name: o_csr_imm[3]
+Automatically naming partition 20 'o_csr_imm.2' using a PO name: o_csr_imm[2]
+Automatically naming partition 21 'o_csr_imm.1' using a PO name: o_csr_imm[1]
+Automatically naming partition 22 'o_csr_imm.0' using a PO name: o_csr_imm[0]
+Automatically naming partition 23 'gen_immdec_w_eq_4.rs2_addr' using a PO name: gen_immdec_w_eq_4.rs2_addr
+Automatically naming partition 24 'gen_immdec_w_eq_4.rs1_addr' using a PO name: gen_immdec_w_eq_4.rs1_addr
+Automatically naming partition 25 'gen_immdec_w_eq_4.rd_addr' using a PO name: gen_immdec_w_eq_4.rd_addr
+Automatically naming partition 26 'gen_immdec_w_eq_4.i20_2' using a PO name: gen_immdec_w_eq_4.i20_2
+Automatically naming partition 27 'gen_immdec_w_eq_4.i7_2' using a PO name: gen_immdec_w_eq_4.i7_2
+Automatically naming partition 28 'gen_immdec_w_eq_4.i31' using a PO name: gen_immdec_w_eq_4.i31
+Automatically naming partition 29 'gen_immdec_w_eq_4.i30' using a PO name: gen_immdec_w_eq_4.i30
+Automatically naming partition 30 'gen_immdec_w_eq_4.i29' using a PO name: gen_immdec_w_eq_4.i29
+Automatically naming partition 31 'gen_immdec_w_eq_4.i28' using a PO name: gen_immdec_w_eq_4.i28
+Automatically naming partition 32 'gen_immdec_w_eq_4.i27' using a PO name: gen_immdec_w_eq_4.i27
+Automatically naming partition 33 'gen_immdec_w_eq_4.i26' using a PO name: gen_immdec_w_eq_4.i26
+Automatically naming partition 34 'gen_immdec_w_eq_4.i25' using a PO name: gen_immdec_w_eq_4.i25
+Automatically naming partition 35 'gen_immdec_w_eq_4.i24' using a PO name: gen_immdec_w_eq_4.i24
+Automatically naming partition 36 'gen_immdec_w_eq_4.i23' using a PO name: gen_immdec_w_eq_4.i23
+Automatically naming partition 37 'gen_immdec_w_eq_4.i22' using a PO name: gen_immdec_w_eq_4.i22
+Automatically naming partition 38 'gen_immdec_w_eq_4.i21' using a PO name: gen_immdec_w_eq_4.i21
+Automatically naming partition 39 'gen_immdec_w_eq_4.i20' using a PO name: gen_immdec_w_eq_4.i20
+Automatically naming partition 40 'gen_immdec_w_eq_4.i19' using a PO name: gen_immdec_w_eq_4.i19
+Automatically naming partition 41 'gen_immdec_w_eq_4.i18' using a PO name: gen_immdec_w_eq_4.i18
+Automatically naming partition 42 'gen_immdec_w_eq_4.i17' using a PO name: gen_immdec_w_eq_4.i17
+Automatically naming partition 43 'gen_immdec_w_eq_4.i16' using a PO name: gen_immdec_w_eq_4.i16
+Automatically naming partition 44 'gen_immdec_w_eq_4.i15' using a PO name: gen_immdec_w_eq_4.i15
+Automatically naming partition 45 'gen_immdec_w_eq_4.i14' using a PO name: gen_immdec_w_eq_4.i14
+Automatically naming partition 46 'gen_immdec_w_eq_4.i13' using a PO name: gen_immdec_w_eq_4.i13
+Automatically naming partition 47 'gen_immdec_w_eq_4.i12' using a PO name: gen_immdec_w_eq_4.i12
+Automatically naming partition 48 'gen_immdec_w_eq_4.i11' using a PO name: gen_immdec_w_eq_4.i11
+Automatically naming partition 49 'gen_immdec_w_eq_4.i10' using a PO name: gen_immdec_w_eq_4.i10
+Automatically naming partition 50 'gen_immdec_w_eq_4.i9' using a PO name: gen_immdec_w_eq_4.i9
+Automatically naming partition 51 'gen_immdec_w_eq_4.i8' using a PO name: gen_immdec_w_eq_4.i8
+Automatically naming partition 52 'gen_immdec_w_eq_4.i7' using a PO name: gen_immdec_w_eq_4.i7
+Automatically naming partition 53 'gen_immdec_w_eq_4.signbit' using a PO name: gen_immdec_w_eq_4.signbit
+
+Partition Summary:
+  Fragments:
+       0: \o_rs2_addr [4]
+       1: \o_rs2_addr [3]
+       2: \o_rs2_addr [2]
+       3: \o_rs2_addr [1]
+       4: \o_rs2_addr [0]
+       5: \o_rs1_addr [4]
+       6: \o_rs1_addr [3]
+       7: \o_rs1_addr [2]
+       8: \o_rs1_addr [1]
+       9: \o_rs1_addr [0]
+      10: \o_rd_addr [4]
+      11: \o_rd_addr [3]
+      12: \o_rd_addr [2]
+      13: \o_rd_addr [1]
+      14: \o_rd_addr [0]
+      15: \o_imm [3]
+      16: \o_imm [2]
+      17: \o_imm [1]
+      18: \o_imm [0]
+      19: \o_csr_imm [3]
+      20: \o_csr_imm [2]
+      21: \o_csr_imm [1]
+      22: \o_csr_imm [0]
+      23: \gen_immdec_w_eq_4.rs2_addr
+      24: \gen_immdec_w_eq_4.rs1_addr
+      25: \gen_immdec_w_eq_4.rd_addr
+      26: \gen_immdec_w_eq_4.i20_2
+      27: \gen_immdec_w_eq_4.i7_2
+      28: \gen_immdec_w_eq_4.i31
+      29: \gen_immdec_w_eq_4.i30
+      30: \gen_immdec_w_eq_4.i29
+      31: \gen_immdec_w_eq_4.i28
+      32: \gen_immdec_w_eq_4.i27
+      33: \gen_immdec_w_eq_4.i26
+      34: \gen_immdec_w_eq_4.i25
+      35: \gen_immdec_w_eq_4.i24
+      36: \gen_immdec_w_eq_4.i23
+      37: \gen_immdec_w_eq_4.i22
+      38: \gen_immdec_w_eq_4.i21
+      39: \gen_immdec_w_eq_4.i20
+      40: \gen_immdec_w_eq_4.i19
+      41: \gen_immdec_w_eq_4.i18
+      42: \gen_immdec_w_eq_4.i17
+      43: \gen_immdec_w_eq_4.i16
+      44: \gen_immdec_w_eq_4.i15
+      45: \gen_immdec_w_eq_4.i14
+      46: \gen_immdec_w_eq_4.i13
+      47: \gen_immdec_w_eq_4.i12
+      48: \gen_immdec_w_eq_4.i11
+      49: \gen_immdec_w_eq_4.i10
+      50: \gen_immdec_w_eq_4.i9
+      51: \gen_immdec_w_eq_4.i8
+      52: \gen_immdec_w_eq_4.i7
+      53: \gen_immdec_w_eq_4.signbit
+  Partitions:
+       0: o_rs2_addr.4
+       1: o_rs2_addr.3
+       2: o_rs2_addr.2
+       3: o_rs2_addr.1
+       4: o_rs2_addr.0
+       5: o_rs1_addr.4
+       6: o_rs1_addr.3
+       7: o_rs1_addr.2
+       8: o_rs1_addr.1
+       9: o_rs1_addr.0
+      10: o_rd_addr.4
+      11: o_rd_addr.3
+      12: o_rd_addr.2
+      13: o_rd_addr.1
+      14: o_rd_addr.0
+      15: o_imm.3
+      16: o_imm.2
+      17: o_imm.1
+      18: o_imm.0
+      19: o_csr_imm.3
+      20: o_csr_imm.2
+      21: o_csr_imm.1
+      22: o_csr_imm.0
+      23: gen_immdec_w_eq_4.rs2_addr
+      24: gen_immdec_w_eq_4.rs1_addr
+      25: gen_immdec_w_eq_4.rd_addr
+      26: gen_immdec_w_eq_4.i20_2
+      27: gen_immdec_w_eq_4.i7_2
+      28: gen_immdec_w_eq_4.i31
+      29: gen_immdec_w_eq_4.i30
+      30: gen_immdec_w_eq_4.i29
+      31: gen_immdec_w_eq_4.i28
+      32: gen_immdec_w_eq_4.i27
+      33: gen_immdec_w_eq_4.i26
+      34: gen_immdec_w_eq_4.i25
+      35: gen_immdec_w_eq_4.i24
+      36: gen_immdec_w_eq_4.i23
+      37: gen_immdec_w_eq_4.i22
+      38: gen_immdec_w_eq_4.i21
+      39: gen_immdec_w_eq_4.i20
+      40: gen_immdec_w_eq_4.i19
+      41: gen_immdec_w_eq_4.i18
+      42: gen_immdec_w_eq_4.i17
+      43: gen_immdec_w_eq_4.i16
+      44: gen_immdec_w_eq_4.i15
+      45: gen_immdec_w_eq_4.i14
+      46: gen_immdec_w_eq_4.i13
+      47: gen_immdec_w_eq_4.i12
+      48: gen_immdec_w_eq_4.i11
+      49: gen_immdec_w_eq_4.i10
+      50: gen_immdec_w_eq_4.i9
+      51: gen_immdec_w_eq_4.i8
+      52: gen_immdec_w_eq_4.i7
+      53: gen_immdec_w_eq_4.signbit
+  Fragment-Partition-Matrix:
+           0           1           2           3           4           5          
+           01234 56789 01234 56789 01234 56789 01234 56789 01234 56789 0123
+       0   #.... ..... ..... ..... ...=. ..... ..... ..... ..... ..... ....  o_rs2_addr.4
+       1   .#... ..... ..... ..... ...=. ..... ..... ..... ..... ..... ....  o_rs2_addr.3
+       2   ..#.. ..... ..... ..... ...=. ..... ..... ..... ..... ..... ....  o_rs2_addr.2
+       3   ...#. ..... ..... ..... ...=. ..... ..... ..... ..... ..... ....  o_rs2_addr.1
+       4   ....# ..... ..... ..... ...=. ..... ..... ..... ..... ..... ....  o_rs2_addr.0
+       5   ..... #.... ..... ..... ....= ..... ..... ..... ..... ..... ....  o_rs1_addr.4
+       6   ..... .#... ..... ..... ....= ..... ..... ..... ..... ..... ....  o_rs1_addr.3
+       7   ..... ..#.. ..... ..... ....= ..... ..... ..... ..... ..... ....  o_rs1_addr.2
+       8   ..... ...#. ..... ..... ....= ..... ..... ..... ..... ..... ....  o_rs1_addr.1
+       9   ..... ....# ..... ..... ....= ..... ..... ..... ..... ..... ....  o_rs1_addr.0
+      10   ..... ..... #.... ..... ..... =.... ..... ..... ..... ..... ....  o_rd_addr.4
+      11   ..... ..... .#... ..... ..... =.... ..... ..... ..... ..... ....  o_rd_addr.3
+      12   ..... ..... ..#.. ..... ..... =.... ..... ..... ..... ..... ....  o_rd_addr.2
+      13   ..... ..... ...#. ..... ..... =.... ..... ..... ..... ..... ....  o_rd_addr.1
+      14   ..... ..... ....# ..... ..... =.... ..... ..... ..... ..... ....  o_rd_addr.0
+      15   ..... ..... ..... #.... ..... ..... ..... .=... ..... ....= ...=  o_imm.3
+      16   ..... ..... ..... .#... ..... ..... ..... ..=.. ..... ..... =...  o_imm.2
+      17   ..... ..... ..... ..#.. ..... ..... ..... ...=. ..... ..... .=..  o_imm.1
+      18   ..... ..... ..... ...#. ..... .==.. ..... ..... ..... ..... ....  o_imm.0
+      19   ..... ..... ..... ....# ..... ..... ..... ..... .=... ..... ....  o_csr_imm.3
+      20   ..... ..... ..... ..... #.... ..... ..... ..... ..=.. ..... ....  o_csr_imm.2
+      21   ..... ..... ..... ..... .#... ..... ..... ..... ...=. ..... ....  o_csr_imm.1
+      22   ..... ..... ..... ..... ..#.. ..... ..... ..... ....= ..... ....  o_csr_imm.0
+      23   ===== ..... ..... ..... ...#. ..... ..... ..... ..... ..... ....  gen_immdec_w_eq_4.rs2_addr
+      24   ..... ===== ..... ..... ....# ..... ..... ..... ..... ..... ....  gen_immdec_w_eq_4.rs1_addr
+      25   ..... ..... ===== ..... ..... #.... ..... ..... ..... ..... ....  gen_immdec_w_eq_4.rd_addr
+      26   ..... ..... ..... ..... ..... .#... ..... =.... ..... ..... ....  gen_immdec_w_eq_4.i20_2
+      27   ..... ..... ..... ..... ..... ..#.. ..... ..... ..... ...=. ....  gen_immdec_w_eq_4.i7_2
+      28   ..... ..... ..... ..... ..... ...#. ..... ..... ..... ..... ....  gen_immdec_w_eq_4.i31
+      29   ..... ..... ..... ..... ..... ....# ..... ..... ..... =.... ...=  gen_immdec_w_eq_4.i30
+      30   ..... ..... ..... ..... ..... ..... #.... ..... ..... .=... ...=  gen_immdec_w_eq_4.i29
+      31   ..... ..... ..... ..... ..... ..... .#... ..... ..... ..=.. ...=  gen_immdec_w_eq_4.i28
+      32   ..... ..... ..... ..... ..... ..... ..#.. ....= ..... ..... ..==  gen_immdec_w_eq_4.i27
+      33   ..... ..... ..... ..... ..... ....= ...#. ..... ..... ..... ....  gen_immdec_w_eq_4.i26
+      34   ..... ..... ..... ..... ..... ..... =...# ..... ..... ..... ....  gen_immdec_w_eq_4.i25
+      35   ..... ..... ..... ..... ..... ..... .=... #.... ..... ..... ....  gen_immdec_w_eq_4.i24
+      36   ..... ..... ..... ..... ..... ..... ..=.. .#... ..... ..... ....  gen_immdec_w_eq_4.i23
+      37   ..... ..... ..... ..... ..... ..... ...=. ..#.. ..... ..... ....  gen_immdec_w_eq_4.i22
+      38   ..... ..... ..... ..... ..... ..... ....= ...#. ..... ..... ....  gen_immdec_w_eq_4.i21
+      39   ..... ..... ..... ..... ..=.. ..... ..... ....# ..... ..... ....  gen_immdec_w_eq_4.i20
+      40   ..... ..... ..... ..... ..... ..... ..... .=... #.... ..... ...=  gen_immdec_w_eq_4.i19
+      41   ..... ..... ..... ....= ..... ..... ..... ..=.. .#... ..... ...=  gen_immdec_w_eq_4.i18
+      42   ..... ..... ..... ..... =.... ..... ..... ...=. ..#.. ..... ...=  gen_immdec_w_eq_4.i17
+      43   ..... ..... ..... ..... .=... .=... ..... ..... ...#. ..... ...=  gen_immdec_w_eq_4.i16
+      44   ..... ..... ..... ..... ..=.. ..... ..... ..... =...# ..... ....  gen_immdec_w_eq_4.i15
+      45   ..... ..... ..... ....= ..... ..... ..... ..... ..... #.... ....  gen_immdec_w_eq_4.i14
+      46   ..... ..... ..... ..... =.... ..... ..... ..... ..... .#... ....  gen_immdec_w_eq_4.i13
+      47   ..... ..... ..... ..... .=... ..... ..... ..... ..... ..#.. ....  gen_immdec_w_eq_4.i12
+      48   ..... ..... ..... ..... ..... ..... .=... ..... ..... ...#. ....  gen_immdec_w_eq_4.i11
+      49   ..... ..... ..... ..... ..... ..... ..=.. ..... ..... ....# ....  gen_immdec_w_eq_4.i10
+      50   ..... ..... ..... ..... ..... ..... ...=. ..... ..... ..... #...  gen_immdec_w_eq_4.i9
+      51   ..... ..... ..... ..... ..... ..... ....= ..... ..... ..... .#..  gen_immdec_w_eq_4.i8
+      52   ..... ..... ..... ..... ..... ..... ..... ..... ..... ..... ..#=  gen_immdec_w_eq_4.i7
+      53   ..... ..... ..... ..... ..... ...=. ..... ..... ..... ..... ...#  gen_immdec_w_eq_4.signbit
+  Legend for Fragment-Partition-Matrix:
+      #  .... partition is this single fragment
+      *  .... fragments merged into single partition
+      +  .... fragments amended to the partition
+      =  .... fragment is driving a partition input
+      -  .... fragment is driving an amended fragment
+      .  .... no relationship between fragment and partition
+      ,  .... unused fragment index (as result of grouping)
+
+3.1.4. Write partitions for module serv_immdec.
+Adding output bit \o_rs2_addr [4] to partition 54.
+Adding output bit \o_rs2_addr [3] to partition 54.
+Adding output bit \o_rs2_addr [2] to partition 54.
+Adding output bit \o_rs2_addr [1] to partition 54.
+Adding output bit \o_rs2_addr [0] to partition 54.
+Adding output bit \o_rs1_addr [4] to partition 54.
+Adding output bit \o_rs1_addr [3] to partition 54.
+Adding output bit \o_rs1_addr [2] to partition 54.
+Adding output bit \o_rs1_addr [1] to partition 54.
+Adding output bit \o_rs1_addr [0] to partition 54.
+Adding output bit \o_rd_addr [4] to partition 54.
+Adding output bit \o_rd_addr [3] to partition 54.
+Adding output bit \o_rd_addr [2] to partition 54.
+Adding output bit \o_rd_addr [1] to partition 54.
+Adding output bit \o_rd_addr [0] to partition 54.
+Adding output bit \o_imm [3] to partition 54.
+Adding output bit \o_imm [2] to partition 54.
+Adding output bit \o_imm [1] to partition 54.
+Adding output bit \o_imm [0] to partition 54.
+Adding output bit \o_csr_imm [3] to partition 54.
+Adding output bit \o_csr_imm [2] to partition 54.
+Adding output bit \o_csr_imm [1] to partition 54.
+Adding output bit \o_csr_imm [0] to partition 54.
+Adding non-output bit \i_wb_rdt [24] to partition 54.
+Adding non-output bit \i_wb_rdt [23] to partition 54.
+Adding non-output bit \i_wb_rdt [22] to partition 54.
+Adding non-output bit \i_wb_rdt [21] to partition 54.
+Adding non-output bit \i_wb_rdt [20] to partition 54.
+Adding non-output bit \i_wb_rdt [19] to partition 54.
+Adding non-output bit \i_wb_rdt [18] to partition 54.
+Adding non-output bit \i_wb_rdt [17] to partition 54.
+Adding non-output bit \i_wb_rdt [16] to partition 54.
+Adding non-output bit \i_wb_rdt [15] to partition 54.
+Adding non-output bit \i_wb_rdt [14] to partition 54.
+Adding non-output bit \i_wb_rdt [13] to partition 54.
+Adding non-output bit \i_wb_rdt [12] to partition 54.
+Adding non-output bit \i_wb_rdt [11] to partition 54.
+Adding non-output bit \i_wb_rdt [10] to partition 54.
+Adding non-output bit \i_wb_rdt [9] to partition 54.
+Adding non-output bit \i_wb_rdt [8] to partition 54.
+Adding non-output bit \i_wb_rdt [7] to partition 54.
+Adding non-output bit \i_wb_rdt [6] to partition 54.
+Adding non-output bit \i_wb_rdt [5] to partition 54.
+Adding non-output bit \i_wb_rdt [4] to partition 54.
+Adding non-output bit \i_wb_rdt [3] to partition 54.
+Adding non-output bit \i_wb_rdt [2] to partition 54.
+Adding non-output bit \i_wb_rdt [1] to partition 54.
+Adding non-output bit \i_wb_rdt [0] to partition 54.
+Adding non-output bit \i_wb_en to partition 54.
+Adding non-output bit \i_immdec_en [3] to partition 54.
+Adding non-output bit \i_immdec_en [2] to partition 54.
+Adding non-output bit \i_immdec_en [1] to partition 54.
+Adding non-output bit \i_immdec_en [0] to partition 54.
+Adding non-output bit \i_ctrl [3] to partition 54.
+Adding non-output bit \i_ctrl [2] to partition 54.
+Adding non-output bit \i_ctrl [1] to partition 54.
+Adding non-output bit \i_ctrl [0] to partition 54.
+Adding non-output bit \i_csr_imm_en to partition 54.
+Adding non-output bit \i_cnt_en to partition 54.
+Adding non-output bit \i_cnt_done to partition 54.
+Adding non-output bit \i_clk to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.signbit to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs2_addr [4] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs2_addr [3] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs2_addr [2] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs2_addr [1] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs2_addr [0] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs1_addr [4] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs1_addr [3] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs1_addr [2] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs1_addr [1] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rs1_addr [0] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rd_addr [4] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rd_addr [3] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rd_addr [2] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rd_addr [1] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.rd_addr [0] to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i9 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i8 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i7_2 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i7 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i31 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i30 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i29 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i28 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i27 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i26 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i25 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i24 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i23 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i22 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i21 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i20_2 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i20 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i19 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i18 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i17 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i16 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i15 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i14 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i13 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i12 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i11 to partition 54.
+Adding non-output bit \gen_immdec_w_eq_4.i10 to partition 54.
+Writing partition 0 as serv_immdec.o_rs2_addr.4.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs2_addr [4] <-> \gen_immdec_w_eq_4.rs2_addr [4]
+  partition po bit 0: \o_rs2_addr [4] <-> \o_rs2_addr [4]
+
+3.1.5. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs2_addr.4.il
+<suppressed ~3028 debug messages>
+
+3.1.6. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs2_addr.4...
+Checking module gold.serv_immdec.o_rs2_addr.4...
+Found and reported 0 problems.
+
+Writing partition 1 as serv_immdec.o_rs2_addr.3.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs2_addr [3] <-> \gen_immdec_w_eq_4.rs2_addr [3]
+  partition po bit 0: \o_rs2_addr [3] <-> \o_rs2_addr [3]
+
+3.1.7. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs2_addr.3.il
+<suppressed ~14 debug messages>
+
+3.1.8. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs2_addr.3...
+Checking module gold.serv_immdec.o_rs2_addr.3...
+Found and reported 0 problems.
+
+Writing partition 2 as serv_immdec.o_rs2_addr.2.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs2_addr [2] <-> \gen_immdec_w_eq_4.rs2_addr [2]
+  partition po bit 0: \o_rs2_addr [2] <-> \o_rs2_addr [2]
+
+3.1.9. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs2_addr.2.il
+<suppressed ~14 debug messages>
+
+3.1.10. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs2_addr.2...
+Checking module gold.serv_immdec.o_rs2_addr.2...
+Found and reported 0 problems.
+
+Writing partition 3 as serv_immdec.o_rs2_addr.1.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs2_addr [1] <-> \gen_immdec_w_eq_4.rs2_addr [1]
+  partition po bit 0: \o_rs2_addr [1] <-> \o_rs2_addr [1]
+
+3.1.11. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs2_addr.1.il
+<suppressed ~14 debug messages>
+
+3.1.12. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs2_addr.1...
+Checking module gold.serv_immdec.o_rs2_addr.1...
+Found and reported 0 problems.
+
+Writing partition 4 as serv_immdec.o_rs2_addr.0.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs2_addr [0] <-> \gen_immdec_w_eq_4.rs2_addr [0]
+  partition po bit 0: \o_rs2_addr [0] <-> \o_rs2_addr [0]
+
+3.1.13. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs2_addr.0.il
+<suppressed ~14 debug messages>
+
+3.1.14. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs2_addr.0...
+Checking module gold.serv_immdec.o_rs2_addr.0...
+Found and reported 0 problems.
+
+Writing partition 5 as serv_immdec.o_rs1_addr.4.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs1_addr [4] <-> \gen_immdec_w_eq_4.rs1_addr [4]
+  partition po bit 0: \o_rs1_addr [4] <-> \o_rs1_addr [4]
+
+3.1.15. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs1_addr.4.il
+<suppressed ~14 debug messages>
+
+3.1.16. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs1_addr.4...
+Checking module gold.serv_immdec.o_rs1_addr.4...
+Found and reported 0 problems.
+
+Writing partition 6 as serv_immdec.o_rs1_addr.3.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs1_addr [3] <-> \gen_immdec_w_eq_4.rs1_addr [3]
+  partition po bit 0: \o_rs1_addr [3] <-> \o_rs1_addr [3]
+
+3.1.17. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs1_addr.3.il
+<suppressed ~14 debug messages>
+
+3.1.18. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs1_addr.3...
+Checking module gold.serv_immdec.o_rs1_addr.3...
+Found and reported 0 problems.
+
+Writing partition 7 as serv_immdec.o_rs1_addr.2.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs1_addr [2] <-> \gen_immdec_w_eq_4.rs1_addr [2]
+  partition po bit 0: \o_rs1_addr [2] <-> \o_rs1_addr [2]
+
+3.1.19. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs1_addr.2.il
+<suppressed ~14 debug messages>
+
+3.1.20. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs1_addr.2...
+Checking module gold.serv_immdec.o_rs1_addr.2...
+Found and reported 0 problems.
+
+Writing partition 8 as serv_immdec.o_rs1_addr.1.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs1_addr [1] <-> \gen_immdec_w_eq_4.rs1_addr [1]
+  partition po bit 0: \o_rs1_addr [1] <-> \o_rs1_addr [1]
+
+3.1.21. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs1_addr.1.il
+<suppressed ~14 debug messages>
+
+3.1.22. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs1_addr.1...
+Checking module gold.serv_immdec.o_rs1_addr.1...
+Found and reported 0 problems.
+
+Writing partition 9 as serv_immdec.o_rs1_addr.0.
+  partition pi bit 0: \gen_immdec_w_eq_4.rs1_addr [0] <-> \gen_immdec_w_eq_4.rs1_addr [0]
+  partition po bit 0: \o_rs1_addr [0] <-> \o_rs1_addr [0]
+
+3.1.23. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rs1_addr.0.il
+<suppressed ~14 debug messages>
+
+3.1.24. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rs1_addr.0...
+Checking module gold.serv_immdec.o_rs1_addr.0...
+Found and reported 0 problems.
+
+Writing partition 10 as serv_immdec.o_rd_addr.4.
+  partition pi bit 0: \gen_immdec_w_eq_4.rd_addr [4] <-> \gen_immdec_w_eq_4.rd_addr [4]
+  partition po bit 0: \o_rd_addr [4] <-> \o_rd_addr [4]
+
+3.1.25. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rd_addr.4.il
+<suppressed ~14 debug messages>
+
+3.1.26. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rd_addr.4...
+Checking module gold.serv_immdec.o_rd_addr.4...
+Found and reported 0 problems.
+
+Writing partition 11 as serv_immdec.o_rd_addr.3.
+  partition pi bit 0: \gen_immdec_w_eq_4.rd_addr [3] <-> \gen_immdec_w_eq_4.rd_addr [3]
+  partition po bit 0: \o_rd_addr [3] <-> \o_rd_addr [3]
+
+3.1.27. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rd_addr.3.il
+<suppressed ~14 debug messages>
+
+3.1.28. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rd_addr.3...
+Checking module gold.serv_immdec.o_rd_addr.3...
+Found and reported 0 problems.
+
+Writing partition 12 as serv_immdec.o_rd_addr.2.
+  partition pi bit 0: \gen_immdec_w_eq_4.rd_addr [2] <-> \gen_immdec_w_eq_4.rd_addr [2]
+  partition po bit 0: \o_rd_addr [2] <-> \o_rd_addr [2]
+
+3.1.29. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rd_addr.2.il
+<suppressed ~14 debug messages>
+
+3.1.30. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rd_addr.2...
+Checking module gold.serv_immdec.o_rd_addr.2...
+Found and reported 0 problems.
+
+Writing partition 13 as serv_immdec.o_rd_addr.1.
+  partition pi bit 0: \gen_immdec_w_eq_4.rd_addr [1] <-> \gen_immdec_w_eq_4.rd_addr [1]
+  partition po bit 0: \o_rd_addr [1] <-> \o_rd_addr [1]
+
+3.1.31. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rd_addr.1.il
+<suppressed ~14 debug messages>
+
+3.1.32. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rd_addr.1...
+Checking module gold.serv_immdec.o_rd_addr.1...
+Found and reported 0 problems.
+
+Writing partition 14 as serv_immdec.o_rd_addr.0.
+  partition pi bit 0: \gen_immdec_w_eq_4.rd_addr [0] <-> \gen_immdec_w_eq_4.rd_addr [0]
+  partition po bit 0: \o_rd_addr [0] <-> \o_rd_addr [0]
+
+3.1.33. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_rd_addr.0.il
+<suppressed ~14 debug messages>
+
+3.1.34. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_rd_addr.0...
+Checking module gold.serv_immdec.o_rd_addr.0...
+Found and reported 0 problems.
+
+Writing partition 15 as serv_immdec.o_imm.3.
+  partition pi bit 0: \i_cnt_done <-> \i_cnt_done
+  partition pi bit 1: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 2: \i_ctrl [0] <-> \i_ctrl [0]
+  partition pi bit 3: \gen_immdec_w_eq_4.i10 <-> \gen_immdec_w_eq_4.i10
+  partition pi bit 4: \gen_immdec_w_eq_4.i23 <-> \gen_immdec_w_eq_4.i23
+  partition po bit 0: \o_imm [3] <-> \o_imm [3]
+
+3.1.35. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_imm.3.il
+<suppressed ~48 debug messages>
+
+3.1.36. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_imm.3...
+Checking module gold.serv_immdec.o_imm.3...
+Found and reported 0 problems.
+
+Writing partition 16 as serv_immdec.o_imm.2.
+  partition pi bit 0: \i_ctrl [0] <-> \i_ctrl [0]
+  partition pi bit 1: \gen_immdec_w_eq_4.i9 <-> \gen_immdec_w_eq_4.i9
+  partition pi bit 2: \gen_immdec_w_eq_4.i22 <-> \gen_immdec_w_eq_4.i22
+  partition po bit 0: \o_imm [2] <-> \o_imm [2]
+
+3.1.37. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_imm.2.il
+<suppressed ~26 debug messages>
+
+3.1.38. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_imm.2...
+Checking module gold.serv_immdec.o_imm.2...
+Found and reported 0 problems.
+
+Writing partition 17 as serv_immdec.o_imm.1.
+  partition pi bit 0: \i_ctrl [0] <-> \i_ctrl [0]
+  partition pi bit 1: \gen_immdec_w_eq_4.i8 <-> \gen_immdec_w_eq_4.i8
+  partition pi bit 2: \gen_immdec_w_eq_4.i21 <-> \gen_immdec_w_eq_4.i21
+  partition po bit 0: \o_imm [1] <-> \o_imm [1]
+
+3.1.39. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_imm.1.il
+<suppressed ~26 debug messages>
+
+3.1.40. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_imm.1...
+Checking module gold.serv_immdec.o_imm.1...
+Found and reported 0 problems.
+
+Writing partition 18 as serv_immdec.o_imm.0.
+  partition pi bit 0: \i_ctrl [0] <-> \i_ctrl [0]
+  partition pi bit 1: \gen_immdec_w_eq_4.i7_2 <-> \gen_immdec_w_eq_4.i7_2
+  partition pi bit 2: \gen_immdec_w_eq_4.i20_2 <-> \gen_immdec_w_eq_4.i20_2
+  partition po bit 0: \o_imm [0] <-> \o_imm [0]
+
+3.1.41. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_imm.0.il
+<suppressed ~26 debug messages>
+
+3.1.42. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_imm.0...
+Checking module gold.serv_immdec.o_imm.0...
+Found and reported 0 problems.
+
+Writing partition 19 as serv_immdec.o_csr_imm.3.
+  partition pi bit 0: \gen_immdec_w_eq_4.i18 <-> \gen_immdec_w_eq_4.i18
+  partition po bit 0: \o_csr_imm [3] <-> \o_csr_imm [3]
+
+3.1.43. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_csr_imm.3.il
+<suppressed ~14 debug messages>
+
+3.1.44. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_csr_imm.3...
+Checking module gold.serv_immdec.o_csr_imm.3...
+Found and reported 0 problems.
+
+Writing partition 20 as serv_immdec.o_csr_imm.2.
+  partition pi bit 0: \gen_immdec_w_eq_4.i17 <-> \gen_immdec_w_eq_4.i17
+  partition po bit 0: \o_csr_imm [2] <-> \o_csr_imm [2]
+
+3.1.45. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_csr_imm.2.il
+<suppressed ~14 debug messages>
+
+3.1.46. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_csr_imm.2...
+Checking module gold.serv_immdec.o_csr_imm.2...
+Found and reported 0 problems.
+
+Writing partition 21 as serv_immdec.o_csr_imm.1.
+  partition pi bit 0: \gen_immdec_w_eq_4.i16 <-> \gen_immdec_w_eq_4.i16
+  partition po bit 0: \o_csr_imm [1] <-> \o_csr_imm [1]
+
+3.1.47. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_csr_imm.1.il
+<suppressed ~14 debug messages>
+
+3.1.48. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_csr_imm.1...
+Checking module gold.serv_immdec.o_csr_imm.1...
+Found and reported 0 problems.
+
+Writing partition 22 as serv_immdec.o_csr_imm.0.
+  partition pi bit 0: \gen_immdec_w_eq_4.i15 <-> \gen_immdec_w_eq_4.i15
+  partition po bit 0: \o_csr_imm [0] <-> \o_csr_imm [0]
+
+3.1.49. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.o_csr_imm.0.il
+<suppressed ~14 debug messages>
+
+3.1.50. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.o_csr_imm.0...
+Checking module gold.serv_immdec.o_csr_imm.0...
+Found and reported 0 problems.
+
+Writing partition 23 as serv_immdec.gen_immdec_w_eq_4.rs2_addr.
+  partition pi bit 0: \i_wb_en <-> \i_wb_en
+  partition pi bit 1: \i_wb_rdt [17] <-> \i_wb_rdt [17]
+  partition pi bit 2: \i_wb_rdt [16] <-> \i_wb_rdt [16]
+  partition pi bit 3: \i_wb_rdt [15] <-> \i_wb_rdt [15]
+  partition pi bit 4: \i_wb_rdt [14] <-> \i_wb_rdt [14]
+  partition pi bit 5: \i_wb_rdt [13] <-> \i_wb_rdt [13]
+  partition pi bit 6: \o_rs2_addr [4] <-> \o_rs2_addr [4]
+  partition pi bit 7: \o_rs2_addr [3] <-> \o_rs2_addr [3]
+  partition pi bit 8: \o_rs2_addr [2] <-> \o_rs2_addr [2]
+  partition pi bit 9: \o_rs2_addr [1] <-> \o_rs2_addr [1]
+  partition pi bit 10: \o_rs2_addr [0] <-> \o_rs2_addr [0]
+  partition pi bit 11: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.rs2_addr [0] <-> \gen_immdec_w_eq_4.rs2_addr [0]
+  partition po bit 1: \gen_immdec_w_eq_4.rs2_addr [1] <-> \gen_immdec_w_eq_4.rs2_addr [1]
+  partition po bit 2: \gen_immdec_w_eq_4.rs2_addr [2] <-> \gen_immdec_w_eq_4.rs2_addr [2]
+  partition po bit 3: \gen_immdec_w_eq_4.rs2_addr [3] <-> \gen_immdec_w_eq_4.rs2_addr [3]
+  partition po bit 4: \gen_immdec_w_eq_4.rs2_addr [4] <-> \gen_immdec_w_eq_4.rs2_addr [4]
+
+3.1.51. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.rs2_addr.il
+<suppressed ~79 debug messages>
+
+3.1.52. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.rs2_addr...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.rs2_addr...
+Found and reported 0 problems.
+
+Writing partition 24 as serv_immdec.gen_immdec_w_eq_4.rs1_addr.
+  partition pi bit 0: \i_wb_en <-> \i_wb_en
+  partition pi bit 1: \i_wb_rdt [12] <-> \i_wb_rdt [12]
+  partition pi bit 2: \i_wb_rdt [11] <-> \i_wb_rdt [11]
+  partition pi bit 3: \i_wb_rdt [10] <-> \i_wb_rdt [10]
+  partition pi bit 4: \i_wb_rdt [9] <-> \i_wb_rdt [9]
+  partition pi bit 5: \i_wb_rdt [8] <-> \i_wb_rdt [8]
+  partition pi bit 6: \o_rs1_addr [4] <-> \o_rs1_addr [4]
+  partition pi bit 7: \o_rs1_addr [3] <-> \o_rs1_addr [3]
+  partition pi bit 8: \o_rs1_addr [2] <-> \o_rs1_addr [2]
+  partition pi bit 9: \o_rs1_addr [1] <-> \o_rs1_addr [1]
+  partition pi bit 10: \o_rs1_addr [0] <-> \o_rs1_addr [0]
+  partition pi bit 11: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.rs1_addr [0] <-> \gen_immdec_w_eq_4.rs1_addr [0]
+  partition po bit 1: \gen_immdec_w_eq_4.rs1_addr [1] <-> \gen_immdec_w_eq_4.rs1_addr [1]
+  partition po bit 2: \gen_immdec_w_eq_4.rs1_addr [2] <-> \gen_immdec_w_eq_4.rs1_addr [2]
+  partition po bit 3: \gen_immdec_w_eq_4.rs1_addr [3] <-> \gen_immdec_w_eq_4.rs1_addr [3]
+  partition po bit 4: \gen_immdec_w_eq_4.rs1_addr [4] <-> \gen_immdec_w_eq_4.rs1_addr [4]
+
+3.1.53. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.rs1_addr.il
+<suppressed ~79 debug messages>
+
+3.1.54. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.rs1_addr...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.rs1_addr...
+Found and reported 0 problems.
+
+Writing partition 25 as serv_immdec.gen_immdec_w_eq_4.rd_addr.
+  partition pi bit 0: \i_wb_en <-> \i_wb_en
+  partition pi bit 1: \i_wb_rdt [4] <-> \i_wb_rdt [4]
+  partition pi bit 2: \i_wb_rdt [3] <-> \i_wb_rdt [3]
+  partition pi bit 3: \i_wb_rdt [2] <-> \i_wb_rdt [2]
+  partition pi bit 4: \i_wb_rdt [1] <-> \i_wb_rdt [1]
+  partition pi bit 5: \i_wb_rdt [0] <-> \i_wb_rdt [0]
+  partition pi bit 6: \o_rd_addr [4] <-> \o_rd_addr [4]
+  partition pi bit 7: \o_rd_addr [3] <-> \o_rd_addr [3]
+  partition pi bit 8: \o_rd_addr [2] <-> \o_rd_addr [2]
+  partition pi bit 9: \o_rd_addr [1] <-> \o_rd_addr [1]
+  partition pi bit 10: \o_rd_addr [0] <-> \o_rd_addr [0]
+  partition pi bit 11: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.rd_addr [0] <-> \gen_immdec_w_eq_4.rd_addr [0]
+  partition po bit 1: \gen_immdec_w_eq_4.rd_addr [1] <-> \gen_immdec_w_eq_4.rd_addr [1]
+  partition po bit 2: \gen_immdec_w_eq_4.rd_addr [2] <-> \gen_immdec_w_eq_4.rd_addr [2]
+  partition po bit 3: \gen_immdec_w_eq_4.rd_addr [3] <-> \gen_immdec_w_eq_4.rd_addr [3]
+  partition po bit 4: \gen_immdec_w_eq_4.rd_addr [4] <-> \gen_immdec_w_eq_4.rd_addr [4]
+
+3.1.55. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.rd_addr.il
+<suppressed ~79 debug messages>
+
+3.1.56. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.rd_addr...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.rd_addr...
+Found and reported 0 problems.
+
+Writing partition 26 as serv_immdec.gen_immdec_w_eq_4.i20_2.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i24 <-> \gen_immdec_w_eq_4.i24
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [13] <-> \i_wb_rdt [13]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i20_2 <-> \gen_immdec_w_eq_4.i20_2
+
+3.1.57. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i20_2.il
+<suppressed ~65 debug messages>
+
+3.1.58. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i20_2...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i20_2...
+Found and reported 0 problems.
+
+Writing partition 27 as serv_immdec.gen_immdec_w_eq_4.i7_2.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i11 <-> \gen_immdec_w_eq_4.i11
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [0] <-> \i_wb_rdt [0]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i7_2 <-> \gen_immdec_w_eq_4.i7_2
+
+3.1.59. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i7_2.il
+<suppressed ~65 debug messages>
+
+3.1.60. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i7_2...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i7_2...
+Found and reported 0 problems.
+
+Writing partition 28 as serv_immdec.gen_immdec_w_eq_4.i31.
+  partition pi bit 0: \i_wb_en <-> \i_wb_en
+  partition pi bit 1: \i_wb_rdt [24] <-> \i_wb_rdt [24]
+  partition pi bit 2: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i31 <-> \gen_immdec_w_eq_4.i31
+
+3.1.61. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i31.il
+<suppressed ~43 debug messages>
+
+3.1.62. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i31...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i31...
+Found and reported 0 problems.
+
+Writing partition 29 as serv_immdec.gen_immdec_w_eq_4.i30.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \i_ctrl [2] <-> \i_ctrl [2]
+  partition pi bit 2: \i_ctrl [1] <-> \i_ctrl [1]
+  partition pi bit 3: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 4: \gen_immdec_w_eq_4.i14 <-> \gen_immdec_w_eq_4.i14
+  partition pi bit 5: \i_wb_en <-> \i_wb_en
+  partition pi bit 6: \i_wb_rdt [23] <-> \i_wb_rdt [23]
+  partition pi bit 7: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i30 <-> \gen_immdec_w_eq_4.i30
+
+3.1.63. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i30.il
+<suppressed ~101 debug messages>
+
+3.1.64. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i30...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i30...
+Found and reported 0 problems.
+
+Writing partition 30 as serv_immdec.gen_immdec_w_eq_4.i29.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \i_ctrl [2] <-> \i_ctrl [2]
+  partition pi bit 2: \i_ctrl [1] <-> \i_ctrl [1]
+  partition pi bit 3: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 4: \gen_immdec_w_eq_4.i13 <-> \gen_immdec_w_eq_4.i13
+  partition pi bit 5: \i_wb_en <-> \i_wb_en
+  partition pi bit 6: \i_wb_rdt [22] <-> \i_wb_rdt [22]
+  partition pi bit 7: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i29 <-> \gen_immdec_w_eq_4.i29
+
+3.1.65. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i29.il
+<suppressed ~101 debug messages>
+
+3.1.66. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i29...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i29...
+Found and reported 0 problems.
+
+Writing partition 31 as serv_immdec.gen_immdec_w_eq_4.i28.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \i_ctrl [2] <-> \i_ctrl [2]
+  partition pi bit 2: \i_ctrl [1] <-> \i_ctrl [1]
+  partition pi bit 3: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 4: \gen_immdec_w_eq_4.i12 <-> \gen_immdec_w_eq_4.i12
+  partition pi bit 5: \i_wb_en <-> \i_wb_en
+  partition pi bit 6: \i_wb_rdt [21] <-> \i_wb_rdt [21]
+  partition pi bit 7: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i28 <-> \gen_immdec_w_eq_4.i28
+
+3.1.67. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i28.il
+<suppressed ~101 debug messages>
+
+3.1.68. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i28...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i28...
+Found and reported 0 problems.
+
+Writing partition 32 as serv_immdec.gen_immdec_w_eq_4.i27.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \i_ctrl [2] <-> \i_ctrl [2]
+  partition pi bit 2: \gen_immdec_w_eq_4.i7 <-> \gen_immdec_w_eq_4.i7
+  partition pi bit 3: \i_ctrl [1] <-> \i_ctrl [1]
+  partition pi bit 4: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 5: \gen_immdec_w_eq_4.i20 <-> \gen_immdec_w_eq_4.i20
+  partition pi bit 6: \i_wb_en <-> \i_wb_en
+  partition pi bit 7: \i_wb_rdt [20] <-> \i_wb_rdt [20]
+  partition pi bit 8: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i27 <-> \gen_immdec_w_eq_4.i27
+
+3.1.69. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i27.il
+<suppressed ~107 debug messages>
+
+3.1.70. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i27...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i27...
+Found and reported 0 problems.
+
+Writing partition 33 as serv_immdec.gen_immdec_w_eq_4.i26.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i30 <-> \gen_immdec_w_eq_4.i30
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [19] <-> \i_wb_rdt [19]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i26 <-> \gen_immdec_w_eq_4.i26
+
+3.1.71. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i26.il
+<suppressed ~65 debug messages>
+
+3.1.72. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i26...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i26...
+Found and reported 0 problems.
+
+Writing partition 34 as serv_immdec.gen_immdec_w_eq_4.i25.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i29 <-> \gen_immdec_w_eq_4.i29
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [18] <-> \i_wb_rdt [18]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i25 <-> \gen_immdec_w_eq_4.i25
+
+3.1.73. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i25.il
+<suppressed ~65 debug messages>
+
+3.1.74. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i25...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i25...
+Found and reported 0 problems.
+
+Writing partition 35 as serv_immdec.gen_immdec_w_eq_4.i24.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i28 <-> \gen_immdec_w_eq_4.i28
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [17] <-> \i_wb_rdt [17]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i24 <-> \gen_immdec_w_eq_4.i24
+
+3.1.75. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i24.il
+<suppressed ~65 debug messages>
+
+3.1.76. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i24...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i24...
+Found and reported 0 problems.
+
+Writing partition 36 as serv_immdec.gen_immdec_w_eq_4.i23.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i27 <-> \gen_immdec_w_eq_4.i27
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [16] <-> \i_wb_rdt [16]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i23 <-> \gen_immdec_w_eq_4.i23
+
+3.1.77. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i23.il
+<suppressed ~65 debug messages>
+
+3.1.78. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i23...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i23...
+Found and reported 0 problems.
+
+Writing partition 37 as serv_immdec.gen_immdec_w_eq_4.i22.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i26 <-> \gen_immdec_w_eq_4.i26
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [15] <-> \i_wb_rdt [15]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i22 <-> \gen_immdec_w_eq_4.i22
+
+3.1.79. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i22.il
+<suppressed ~65 debug messages>
+
+3.1.80. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i22...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i22...
+Found and reported 0 problems.
+
+Writing partition 38 as serv_immdec.gen_immdec_w_eq_4.i21.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i25 <-> \gen_immdec_w_eq_4.i25
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [14] <-> \i_wb_rdt [14]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i21 <-> \gen_immdec_w_eq_4.i21
+
+3.1.81. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i21.il
+<suppressed ~65 debug messages>
+
+3.1.82. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i21...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i21...
+Found and reported 0 problems.
+
+Writing partition 39 as serv_immdec.gen_immdec_w_eq_4.i20.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \o_csr_imm [0] <-> \o_csr_imm [0]
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [13] <-> \i_wb_rdt [13]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i20 <-> \gen_immdec_w_eq_4.i20
+
+3.1.83. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i20.il
+<suppressed ~65 debug messages>
+
+3.1.84. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i20...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i20...
+Found and reported 0 problems.
+
+Writing partition 40 as serv_immdec.gen_immdec_w_eq_4.i19.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \i_ctrl [3] <-> \i_ctrl [3]
+  partition pi bit 2: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 3: \gen_immdec_w_eq_4.i23 <-> \gen_immdec_w_eq_4.i23
+  partition pi bit 4: \i_wb_en <-> \i_wb_en
+  partition pi bit 5: \i_wb_rdt [12] <-> \i_wb_rdt [12]
+  partition pi bit 6: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i19 <-> \gen_immdec_w_eq_4.i19
+
+3.1.85. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i19.il
+<suppressed ~87 debug messages>
+
+3.1.86. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i19...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i19...
+Found and reported 0 problems.
+
+Writing partition 41 as serv_immdec.gen_immdec_w_eq_4.i18.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \i_ctrl [3] <-> \i_ctrl [3]
+  partition pi bit 2: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 3: \gen_immdec_w_eq_4.i22 <-> \gen_immdec_w_eq_4.i22
+  partition pi bit 4: \i_wb_en <-> \i_wb_en
+  partition pi bit 5: \i_wb_rdt [11] <-> \i_wb_rdt [11]
+  partition pi bit 6: \o_csr_imm [3] <-> \o_csr_imm [3]
+  partition pi bit 7: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i18 <-> \gen_immdec_w_eq_4.i18
+
+3.1.87. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i18.il
+<suppressed ~91 debug messages>
+
+3.1.88. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i18...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i18...
+Found and reported 0 problems.
+
+Writing partition 42 as serv_immdec.gen_immdec_w_eq_4.i17.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \i_ctrl [3] <-> \i_ctrl [3]
+  partition pi bit 2: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 3: \gen_immdec_w_eq_4.i21 <-> \gen_immdec_w_eq_4.i21
+  partition pi bit 4: \i_wb_en <-> \i_wb_en
+  partition pi bit 5: \i_wb_rdt [10] <-> \i_wb_rdt [10]
+  partition pi bit 6: \o_csr_imm [2] <-> \o_csr_imm [2]
+  partition pi bit 7: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i17 <-> \gen_immdec_w_eq_4.i17
+
+3.1.89. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i17.il
+<suppressed ~91 debug messages>
+
+3.1.90. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i17...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i17...
+Found and reported 0 problems.
+
+Writing partition 43 as serv_immdec.gen_immdec_w_eq_4.i16.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \i_ctrl [3] <-> \i_ctrl [3]
+  partition pi bit 2: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 3: \gen_immdec_w_eq_4.i20_2 <-> \gen_immdec_w_eq_4.i20_2
+  partition pi bit 4: \i_wb_en <-> \i_wb_en
+  partition pi bit 5: \i_wb_rdt [9] <-> \i_wb_rdt [9]
+  partition pi bit 6: \o_csr_imm [1] <-> \o_csr_imm [1]
+  partition pi bit 7: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i16 <-> \gen_immdec_w_eq_4.i16
+
+3.1.91. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i16.il
+<suppressed ~91 debug messages>
+
+3.1.92. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i16...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i16...
+Found and reported 0 problems.
+
+Writing partition 44 as serv_immdec.gen_immdec_w_eq_4.i15.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i19 <-> \gen_immdec_w_eq_4.i19
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [8] <-> \i_wb_rdt [8]
+  partition pi bit 4: \o_csr_imm [0] <-> \o_csr_imm [0]
+  partition pi bit 5: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i15 <-> \gen_immdec_w_eq_4.i15
+
+3.1.93. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i15.il
+<suppressed ~69 debug messages>
+
+3.1.94. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i15...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i15...
+Found and reported 0 problems.
+
+Writing partition 45 as serv_immdec.gen_immdec_w_eq_4.i14.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \o_csr_imm [3] <-> \o_csr_imm [3]
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [7] <-> \i_wb_rdt [7]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i14 <-> \gen_immdec_w_eq_4.i14
+
+3.1.95. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i14.il
+<suppressed ~65 debug messages>
+
+3.1.96. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i14...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i14...
+Found and reported 0 problems.
+
+Writing partition 46 as serv_immdec.gen_immdec_w_eq_4.i13.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \o_csr_imm [2] <-> \o_csr_imm [2]
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [6] <-> \i_wb_rdt [6]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i13 <-> \gen_immdec_w_eq_4.i13
+
+3.1.97. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i13.il
+<suppressed ~65 debug messages>
+
+3.1.98. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i13...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i13...
+Found and reported 0 problems.
+
+Writing partition 47 as serv_immdec.gen_immdec_w_eq_4.i12.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \o_csr_imm [1] <-> \o_csr_imm [1]
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [5] <-> \i_wb_rdt [5]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i12 <-> \gen_immdec_w_eq_4.i12
+
+3.1.99. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i12.il
+<suppressed ~65 debug messages>
+
+3.1.100. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i12...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i12...
+Found and reported 0 problems.
+
+Writing partition 48 as serv_immdec.gen_immdec_w_eq_4.i11.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i28 <-> \gen_immdec_w_eq_4.i28
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [4] <-> \i_wb_rdt [4]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i11 <-> \gen_immdec_w_eq_4.i11
+
+3.1.101. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i11.il
+<suppressed ~65 debug messages>
+
+3.1.102. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i11...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i11...
+Found and reported 0 problems.
+
+Writing partition 49 as serv_immdec.gen_immdec_w_eq_4.i10.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i27 <-> \gen_immdec_w_eq_4.i27
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [3] <-> \i_wb_rdt [3]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i10 <-> \gen_immdec_w_eq_4.i10
+
+3.1.103. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i10.il
+<suppressed ~65 debug messages>
+
+3.1.104. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i10...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i10...
+Found and reported 0 problems.
+
+Writing partition 50 as serv_immdec.gen_immdec_w_eq_4.i9.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i26 <-> \gen_immdec_w_eq_4.i26
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [2] <-> \i_wb_rdt [2]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i9 <-> \gen_immdec_w_eq_4.i9
+
+3.1.105. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i9.il
+<suppressed ~65 debug messages>
+
+3.1.106. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i9...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i9...
+Found and reported 0 problems.
+
+Writing partition 51 as serv_immdec.gen_immdec_w_eq_4.i8.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i25 <-> \gen_immdec_w_eq_4.i25
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [1] <-> \i_wb_rdt [1]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i8 <-> \gen_immdec_w_eq_4.i8
+
+3.1.107. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i8.il
+<suppressed ~65 debug messages>
+
+3.1.108. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i8...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i8...
+Found and reported 0 problems.
+
+Writing partition 52 as serv_immdec.gen_immdec_w_eq_4.i7.
+  partition pi bit 0: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 1: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition pi bit 2: \i_wb_en <-> \i_wb_en
+  partition pi bit 3: \i_wb_rdt [0] <-> \i_wb_rdt [0]
+  partition pi bit 4: \i_clk <-> \i_clk
+  partition po bit 0: \gen_immdec_w_eq_4.i7 <-> \gen_immdec_w_eq_4.i7
+
+3.1.109. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.i7.il
+<suppressed ~65 debug messages>
+
+3.1.110. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.i7...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.i7...
+Found and reported 0 problems.
+
+Writing partition 53 as serv_immdec.gen_immdec_w_eq_4.signbit.
+  partition pi bit 0: \i_csr_imm_en <-> \i_csr_imm_en
+  partition pi bit 1: \gen_immdec_w_eq_4.i31 <-> \gen_immdec_w_eq_4.i31
+  partition po bit 0: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+
+3.1.111. Executing RTLIL backend.
+Output filename: partitions/serv_immdec.gen_immdec_w_eq_4.signbit.il
+<suppressed ~30 debug messages>
+
+3.1.112. Executing CHECK pass (checking for obvious problems).
+Checking module gate.serv_immdec.gen_immdec_w_eq_4.signbit...
+Checking module gold.serv_immdec.gen_immdec_w_eq_4.signbit...
+Found and reported 0 problems.
+
+Writing partition 54 as serv_immdec.
+  partition pi bit 0: \i_immdec_en [0] <-> \i_immdec_en [0]
+  partition pi bit 1: \i_immdec_en [1] <-> \i_immdec_en [1]
+  partition pi bit 2: \i_immdec_en [2] <-> \i_immdec_en [2]
+  partition pi bit 3: \i_immdec_en [3] <-> \i_immdec_en [3]
+  partition pi bit 4: \i_wb_rdt [5] <-> \i_wb_rdt [5]
+  partition pi bit 5: \i_wb_rdt [21] <-> \i_wb_rdt [21]
+  partition pi bit 6: \i_wb_rdt [6] <-> \i_wb_rdt [6]
+  partition pi bit 7: \i_wb_rdt [22] <-> \i_wb_rdt [22]
+  partition pi bit 8: \i_wb_rdt [18] <-> \i_wb_rdt [18]
+  partition pi bit 9: \i_wb_rdt [7] <-> \i_wb_rdt [7]
+  partition pi bit 10: \i_wb_rdt [23] <-> \i_wb_rdt [23]
+  partition pi bit 11: \i_wb_rdt [19] <-> \i_wb_rdt [19]
+  partition pi bit 12: \i_cnt_done <-> \i_cnt_done
+  partition pi bit 13: \i_ctrl [0] <-> \i_ctrl [0]
+  partition pi bit 14: \i_ctrl [2] <-> \i_ctrl [2]
+  partition pi bit 15: \i_ctrl [1] <-> \i_ctrl [1]
+  partition pi bit 16: \i_cnt_en <-> \i_cnt_en
+  partition pi bit 17: \i_ctrl [3] <-> \i_ctrl [3]
+  partition pi bit 18: \i_csr_imm_en <-> \i_csr_imm_en
+  partition pi bit 19: \i_wb_rdt [24] <-> \i_wb_rdt [24]
+  partition pi bit 20: \i_wb_rdt [20] <-> \i_wb_rdt [20]
+  partition pi bit 21: \i_wb_rdt [4] <-> \i_wb_rdt [4]
+  partition pi bit 22: \i_wb_rdt [3] <-> \i_wb_rdt [3]
+  partition pi bit 23: \i_wb_rdt [2] <-> \i_wb_rdt [2]
+  partition pi bit 24: \i_wb_rdt [1] <-> \i_wb_rdt [1]
+  partition pi bit 25: \i_wb_rdt [0] <-> \i_wb_rdt [0]
+  partition pi bit 26: \i_wb_rdt [12] <-> \i_wb_rdt [12]
+  partition pi bit 27: \i_wb_rdt [11] <-> \i_wb_rdt [11]
+  partition pi bit 28: \i_wb_rdt [10] <-> \i_wb_rdt [10]
+  partition pi bit 29: \i_wb_rdt [9] <-> \i_wb_rdt [9]
+  partition pi bit 30: \i_wb_rdt [8] <-> \i_wb_rdt [8]
+  partition pi bit 31: \i_wb_en <-> \i_wb_en
+  partition pi bit 32: \i_wb_rdt [17] <-> \i_wb_rdt [17]
+  partition pi bit 33: \i_wb_rdt [16] <-> \i_wb_rdt [16]
+  partition pi bit 34: \i_wb_rdt [15] <-> \i_wb_rdt [15]
+  partition pi bit 35: \i_wb_rdt [14] <-> \i_wb_rdt [14]
+  partition pi bit 36: \i_wb_rdt [13] <-> \i_wb_rdt [13]
+  partition pi bit 37: \i_clk <-> \i_clk
+  partition mp bit 0: \gen_immdec_w_eq_4.i11 <-> \gen_immdec_w_eq_4.i11
+  partition mp bit 1: \gen_immdec_w_eq_4.i7_2 <-> \gen_immdec_w_eq_4.i7_2
+  partition mp bit 2: \gen_immdec_w_eq_4.i16 <-> \gen_immdec_w_eq_4.i16
+  partition mp bit 3: \gen_immdec_w_eq_4.i12 <-> \gen_immdec_w_eq_4.i12
+  partition mp bit 4: \gen_immdec_w_eq_4.i28 <-> \gen_immdec_w_eq_4.i28
+  partition mp bit 5: \gen_immdec_w_eq_4.i24 <-> \gen_immdec_w_eq_4.i24
+  partition mp bit 6: \gen_immdec_w_eq_4.i20_2 <-> \gen_immdec_w_eq_4.i20_2
+  partition mp bit 7: \gen_immdec_w_eq_4.i8 <-> \gen_immdec_w_eq_4.i8
+  partition mp bit 8: \gen_immdec_w_eq_4.i17 <-> \gen_immdec_w_eq_4.i17
+  partition mp bit 9: \gen_immdec_w_eq_4.i13 <-> \gen_immdec_w_eq_4.i13
+  partition mp bit 10: \gen_immdec_w_eq_4.i29 <-> \gen_immdec_w_eq_4.i29
+  partition mp bit 11: \gen_immdec_w_eq_4.i25 <-> \gen_immdec_w_eq_4.i25
+  partition mp bit 12: \gen_immdec_w_eq_4.i21 <-> \gen_immdec_w_eq_4.i21
+  partition mp bit 13: \gen_immdec_w_eq_4.i9 <-> \gen_immdec_w_eq_4.i9
+  partition mp bit 14: \gen_immdec_w_eq_4.i18 <-> \gen_immdec_w_eq_4.i18
+  partition mp bit 15: \gen_immdec_w_eq_4.i14 <-> \gen_immdec_w_eq_4.i14
+  partition mp bit 16: \gen_immdec_w_eq_4.i30 <-> \gen_immdec_w_eq_4.i30
+  partition mp bit 17: \gen_immdec_w_eq_4.i26 <-> \gen_immdec_w_eq_4.i26
+  partition mp bit 18: \gen_immdec_w_eq_4.i22 <-> \gen_immdec_w_eq_4.i22
+  partition mp bit 19: \gen_immdec_w_eq_4.i10 <-> \gen_immdec_w_eq_4.i10
+  partition mp bit 20: \gen_immdec_w_eq_4.i7 <-> \gen_immdec_w_eq_4.i7
+  partition mp bit 21: \gen_immdec_w_eq_4.i31 <-> \gen_immdec_w_eq_4.i31
+  partition mp bit 22: \gen_immdec_w_eq_4.signbit <-> \gen_immdec_w_eq_4.signbit
+  partition mp bit 23: \gen_immdec_w_eq_4.i19 <-> \gen_immdec_w_eq_4.i19
+  partition mp bit 24: \gen_immdec_w_eq_4.i15 <-> \gen_immdec_w_eq_4.i15
+  partition mp bit 25: \gen_immdec_w_eq_4.i20 <-> \gen_immdec_w_eq_4.i20
+  partition mp bit 26: \gen_immdec_w_eq_4.i27 <-> \gen_immdec_w_eq_4.i27
+  partition mp bit 27: \gen_immdec_w_eq_4.i23 <-> \gen_immdec_w_eq_4.i23
+  partition mp bit 28: \gen_immdec_w_eq_4.rd_addr [3] <-> \gen_immdec_w_eq_4.rd_addr [3]
+  partition mp bit 29: \gen_immdec_w_eq_4.rd_addr [2] <-> \gen_immdec_w_eq_4.rd_addr [2]
+  partition mp bit 30: \gen_immdec_w_eq_4.rd_addr [1] <-> \gen_immdec_w_eq_4.rd_addr [1]
+  partition mp bit 31: \gen_immdec_w_eq_4.rd_addr [0] <-> \gen_immdec_w_eq_4.rd_addr [0]
+  partition mp bit 32: \gen_immdec_w_eq_4.rd_addr [4] <-> \gen_immdec_w_eq_4.rd_addr [4]
+  partition mp bit 33: \gen_immdec_w_eq_4.rs1_addr [3] <-> \gen_immdec_w_eq_4.rs1_addr [3]
+  partition mp bit 34: \gen_immdec_w_eq_4.rs1_addr [2] <-> \gen_immdec_w_eq_4.rs1_addr [2]
+  partition mp bit 35: \gen_immdec_w_eq_4.rs1_addr [1] <-> \gen_immdec_w_eq_4.rs1_addr [1]
+  partition mp bit 36: \gen_immdec_w_eq_4.rs1_addr [0] <-> \gen_immdec_w_eq_4.rs1_addr [0]
+  partition mp bit 37: \gen_immdec_w_eq_4.rs1_addr [4] <-> \gen_immdec_w_eq_4.rs1_addr [4]
+  partition mp bit 38: \gen_immdec_w_eq_4.rs2_addr [3] <-> \gen_immdec_w_eq_4.rs2_addr [3]
+  partition mp bit 39: \gen_immdec_w_eq_4.rs2_addr [2] <-> \gen_immdec_w_eq_4.rs2_addr [2]
+  partition mp bit 40: \gen_immdec_w_eq_4.rs2_addr [1] <-> \gen_immdec_w_eq_4.rs2_addr [1]
+  partition mp bit 41: \gen_immdec_w_eq_4.rs2_addr [0] <-> \gen_immdec_w_eq_4.rs2_addr [0]
+  partition mp bit 42: \gen_immdec_w_eq_4.rs2_addr [4] <-> \gen_immdec_w_eq_4.rs2_addr [4]
+  partition po bit 0: \o_csr_imm [0] <-> \o_csr_imm [0]
+  partition po bit 1: \o_csr_imm [1] <-> \o_csr_imm [1]
+  partition po bit 2: \o_csr_imm [2] <-> \o_csr_imm [2]
+  partition po bit 3: \o_csr_imm [3] <-> \o_csr_imm [3]
+  partition po bit 4: \o_imm [0] <-> \o_imm [0]
+  partition po bit 5: \o_imm [1] <-> \o_imm [1]
+  partition po bit 6: \o_imm [2] <-> \o_imm [2]
+  partition po bit 7: \o_imm [3] <-> \o_imm [3]
+  partition po bit 8: \o_rd_addr [0] <-> \o_rd_addr [0]
+  partition po bit 9: \o_rd_addr [1] <-> \o_rd_addr [1]
+  partition po bit 10: \o_rd_addr [2] <-> \o_rd_addr [2]
+  partition po bit 11: \o_rd_addr [3] <-> \o_rd_addr [3]
+  partition po bit 12: \o_rd_addr [4] <-> \o_rd_addr [4]
+  partition po bit 13: \o_rs1_addr [0] <-> \o_rs1_addr [0]
+  partition po bit 14: \o_rs1_addr [1] <-> \o_rs1_addr [1]
+  partition po bit 15: \o_rs1_addr [2] <-> \o_rs1_addr [2]
+  partition po bit 16: \o_rs1_addr [3] <-> \o_rs1_addr [3]
+  partition po bit 17: \o_rs1_addr [4] <-> \o_rs1_addr [4]
+  partition po bit 18: \o_rs2_addr [0] <-> \o_rs2_addr [0]
+  partition po bit 19: \o_rs2_addr [1] <-> \o_rs2_addr [1]
+  partition po bit 20: \o_rs2_addr [2] <-> \o_rs2_addr [2]
+  partition po bit 21: \o_rs2_addr [3] <-> \o_rs2_addr [3]
+  partition po bit 22: \o_rs2_addr [4] <-> \o_rs2_addr [4]
+
+3.1.113. Executing RTLIL backend.
+Output filename: modules/serv_immdec.il
+<suppressed ~1673 debug messages>
+
+End of script. Logfile hash: 4fef408df2, CPU: user 0.02s system 0.01s, MEM: 15.50 MB peak
+Yosys 0.58+89 (git sha1 75eff54b3, clang++ 18.1.8 -fPIC -O3)
+Time spent: 67% 1x eqy_partition (0 sec), 13% 55x write_rtlil (0 sec), ...

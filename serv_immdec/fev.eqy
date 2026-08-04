@@ -1,0 +1,13 @@
+[options]
+
+[gold]
+read -sv prepared.sv
+prep -top serv_immdec
+
+[gate]
+read -sv wip.sv
+prep -top serv_immdec
+
+[strategy simple]
+use sat
+depth 10

@@ -1,0 +1,6 @@
+read -sv prepared.sv
+prep -top serv_immdec
+opt_clean
+check -initdrv
+setundef -undriven -undef
+write_rtlil eqy_work/fev_full/gold.il

@@ -1,0 +1,27 @@
+[options]
+
+[gold]
+read -sv prepared.sv
+chparam -set W 1 -set SHARED_RFADDR_IMM_REGS 0
+prep -top serv_immdec
+
+[gate]
+read -sv wip.sv
+chparam -set W 1 -set SHARED_RFADDR_IMM_REGS 0
+prep -top serv_immdec
+
+[match serv_immdec]
+gold-match gen_immdec_w_eq_1.imm31 gen_immdec_w_eq_1.imm31
+gold-match gen_immdec_w_eq_1.imm19_12_20 gen_immdec_w_eq_1.imm19_12_20
+gold-match gen_immdec_w_eq_1.imm7 gen_immdec_w_eq_1.imm7
+gold-match gen_immdec_w_eq_1.imm30_25 gen_immdec_w_eq_1.imm30_25
+gold-match gen_immdec_w_eq_1.imm24_20 gen_immdec_w_eq_1.imm24_20
+gold-match gen_immdec_w_eq_1.imm11_7 gen_immdec_w_eq_1.imm11_7
+gold-match gen_immdec_w_eq_1.signbit gen_immdec_w_eq_1.signbit
+gold-match gen_immdec_w_eq_1.gen_separate_imm_regs.rd_addr gen_immdec_w_eq_1.gen_separate_imm_regs.rd_addr
+gold-match gen_immdec_w_eq_1.gen_separate_imm_regs.rs1_addr gen_immdec_w_eq_1.gen_separate_imm_regs.rs1_addr
+gold-match gen_immdec_w_eq_1.gen_separate_imm_regs.rs2_addr gen_immdec_w_eq_1.gen_separate_imm_regs.rs2_addr
+
+[strategy simple]
+use sat
+depth 10

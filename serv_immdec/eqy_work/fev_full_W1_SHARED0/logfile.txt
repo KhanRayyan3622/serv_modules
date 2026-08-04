@@ -1,0 +1,100 @@
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] read_gold: starting process "yosys -ql eqy_work/fev_full_W1_SHARED0/gold.log eqy_work/fev_full_W1_SHARED0/gold.ys"
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] read_gold: finished (returncode=0)
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] read_gate: starting process "yosys -ql eqy_work/fev_full_W1_SHARED0/gate.log eqy_work/fev_full_W1_SHARED0/gate.ys"
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] read_gate: finished (returncode=0)
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] combine: starting process "yosys -ql eqy_work/fev_full_W1_SHARED0/combine.log eqy_work/fev_full_W1_SHARED0/combine.ys"
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] combine: finished (returncode=0)
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] partition: starting process "cd eqy_work/fev_full_W1_SHARED0; yosys -ql partition.log partition.ys"
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] partition: finished (returncode=0)
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: starting process "make -C eqy_work/fev_full_W1_SHARED0 -f strategies.mk"
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: make: Entering directory '/workspace/proj/eqy_work/fev_full_W1_SHARED0'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.gen_separate_imm_regs.rd_addr'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.gen_separate_imm_regs.rd_addr' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.gen_separate_imm_regs.rs1_addr'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.gen_separate_imm_regs.rs1_addr' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.gen_separate_imm_regs.rs2_addr'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.gen_separate_imm_regs.rs2_addr' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.imm11_7'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.imm11_7' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.imm19_12_20'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.imm19_12_20' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.imm24_20'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.imm24_20' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.imm30_25'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.imm30_25' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.imm31'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.imm31' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.imm7'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.imm7' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.gen_immdec_w_eq_1.signbit'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.gen_immdec_w_eq_1.signbit' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_csr_imm'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_csr_imm' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_imm'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_imm' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rd_addr.0'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rd_addr.0' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rd_addr.1'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rd_addr.1' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rd_addr.2'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rd_addr.2' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rd_addr.3'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rd_addr.3' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rd_addr.4'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rd_addr.4' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs1_addr.0'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs1_addr.0' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs1_addr.1'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs1_addr.1' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs1_addr.2'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs1_addr.2' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs1_addr.3'..
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs1_addr.3' using strategy 'simple'
+EQY 16:18:47 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs1_addr.4'..
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs1_addr.4' using strategy 'simple'
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs2_addr.0'..
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs2_addr.0' using strategy 'simple'
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs2_addr.1'..
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs2_addr.1' using strategy 'simple'
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs2_addr.2'..
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs2_addr.2' using strategy 'simple'
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs2_addr.3'..
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs2_addr.3' using strategy 'simple'
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Running strategy 'simple' on 'serv_immdec.o_rs2_addr.4'..
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: Proved equivalence of partition 'serv_immdec.o_rs2_addr.4' using strategy 'simple'
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: make -f strategies.mk summary
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: make[1]: Entering directory '/workspace/proj/eqy_work/fev_full_W1_SHARED0'
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: make[1]: Leaving directory '/workspace/proj/eqy_work/fev_full_W1_SHARED0'
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: make: Leaving directory '/workspace/proj/eqy_work/fev_full_W1_SHARED0'
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] run: finished (returncode=0)
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs2_addr.4
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs2_addr.3
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs2_addr.2
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs2_addr.1
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs2_addr.0
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs1_addr.4
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs1_addr.3
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs1_addr.2
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs1_addr.1
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rs1_addr.0
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rd_addr.4
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rd_addr.3
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rd_addr.2
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rd_addr.1
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_rd_addr.0
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_imm
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.o_csr_imm
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.gen_separate_imm_regs.rs2_addr
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.gen_separate_imm_regs.rs1_addr
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.gen_separate_imm_regs.rd_addr
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.signbit
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.imm11_7
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.imm24_20
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.imm30_25
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.imm7
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.imm19_12_20
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved equivalence of partition serv_immdec.gen_immdec_w_eq_1.imm31
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] Successfully proved designs equivalent
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+EQY 16:18:48 [eqy_work/fev_full_W1_SHARED0] DONE (PASS, rc=0)

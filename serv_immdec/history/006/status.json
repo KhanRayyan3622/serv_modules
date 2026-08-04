@@ -1,0 +1,1 @@
+{"task": "Eliminate Split Assignments", "fev.sh": "PASS", "llm": "Consolidated o_csr_imm[3:0] to single concatenation {i18,i17,i16,i15} and o_imm[3:0] to single concatenation. W=1 branch had no split assigns. FEV passed all 3."}
